@@ -146,7 +146,7 @@ Note: A currently moving widget has the highest priority and is always drawn on 
 
 So let us imagine that we want to draw three rectangles on top of each other, as shown.
 
-![](https://raw.githubusercontent.com/mmascord/Flax/master/training/material/images/layers.png?token=6444768__eyJzY29wZSI6IlJhd0Jsb2I6bW1hc2NvcmQvRmxheC9tYXN0ZXIvdHJhaW5pbmcvbWF0ZXJpYWwvaW1hZ2VzL2xheWVycy5wbmciLCJleHBpcmVzIjoxMzk3MTQyNTQ2fQ%3D%3D--05ae30b7ba676a913f4d9718262957aaa25b5639)
+![](https://raw.githubusercontent.com/csc/Flax/master/training/material/images/layers.png?token=6444768__eyJzY29wZSI6IlJhd0Jsb2I6bW1hc2NvcmQvRmxheC9tYXN0ZXIvdHJhaW5pbmcvbWF0ZXJpYWwvaW1hZ2VzL2xheWVycy5wbmciLCJleHBpcmVzIjoxMzk3MTQyNTQ2fQ%3D%3D--05ae30b7ba676a913f4d9718262957aaa25b5639)
 
 The pink rectangle was assigned the **l** = 1, the yellow **l** = 2 and the blue **l** = 3.  The higher layers are drawn on top of the lower layers.
 
