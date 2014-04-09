@@ -8,7 +8,7 @@ In this example we will use a **Circle** widget as a dialog circle and the "yes"
 
 The **Circle** will be displayed as:
 
-![](https://raw.githubusercontent.com/mmascord/Flax/master/training/material/images/circle_example.png?token=6444768__eyJzY29wZSI6IlJhd0Jsb2I6bW1hc2NvcmQvRmxheC9tYXN0ZXIvdHJhaW5pbmcvbWF0ZXJpYWwvaW1hZ2VzL2NpcmNsZV9leGFtcGxlLnBuZyIsImV4cGlyZXMiOjEzOTcyMzA3Mzh9--1caa04826442aaf3dc832bbcaa6bbe50876b72da)
+![](https://raw.githubusercontent.com/csc/Flax/master/training/material/images/circle_example.png?token=6444768__eyJzY29wZSI6IlJhd0Jsb2I6Y3NjL0ZsYXgvbWFzdGVyL3RyYWluaW5nL21hdGVyaWFsL2ltYWdlcy9jaXJjbGVfZXhhbXBsZS5wbmciLCJleHBpcmVzIjoxMzk3NjU1NjkyfQ%3D%3D--41a7801bd5f3ec5ed54aaffcdde5de5e697be402)
 
 The "Button" **Circle** will be defined in the common.xml file so that they can be reused through out the whole application.
 
