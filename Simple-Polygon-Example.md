@@ -8,7 +8,7 @@ In this example we will use a **Polygon** widget as a dialog triangle and the "y
 
 The **Polygon** will be displayed as:
 
-![](https://raw.githubusercontent.com/mmascord/Flax/master/training/material/images/polygon_example.png?token=6444768__eyJzY29wZSI6IlJhd0Jsb2I6bW1hc2NvcmQvRmxheC9tYXN0ZXIvdHJhaW5pbmcvbWF0ZXJpYWwvaW1hZ2VzL3BvbHlnb25fZXhhbXBsZS5wbmciLCJleHBpcmVzIjoxMzk3MjM5MDY2fQ%3D%3D--2a0e6e62594f8f53d15755c663ddff62152440ad)
+![](https://raw.githubusercontent.com/csc/Flax/master/training/material/images/polygon_example.png?token=6444768__eyJzY29wZSI6IlJhd0Jsb2I6Y3NjL0ZsYXgvbWFzdGVyL3RyYWluaW5nL21hdGVyaWFsL2ltYWdlcy9wb2x5Z29uX2V4YW1wbGUucG5nIiwiZXhwaXJlcyI6MTM5NzY1NTgzMX0%3D--222db0f61d492abfb798418e4864cbd10c9e044c)
 
 The "Button" **Polygon** will be defined in the common.xml file so that they can be reused through out the whole application.
 
