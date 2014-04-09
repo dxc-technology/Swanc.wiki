@@ -8,7 +8,7 @@ In this example we will use a **Fragment** widget as a header box for the page. 
 
 The page will be displayed as:
 
-![](https://raw.githubusercontent.com/mmascord/Flax/master/training/material/images/fragment_example.png?token=6444768__eyJzY29wZSI6IlJhd0Jsb2I6bW1hc2NvcmQvRmxheC9tYXN0ZXIvdHJhaW5pbmcvbWF0ZXJpYWwvaW1hZ2VzL2ZyYWdtZW50X2V4YW1wbGUucG5nIiwiZXhwaXJlcyI6MTM5NzIyODI0MX0%3D--88bef47dfa413667f5a1c7e65222cf060166df5d)
+![](https://raw.githubusercontent.com/csc/Flax/master/training/material/images/fragment_example.png?token=6444768__eyJzY29wZSI6IlJhd0Jsb2I6Y3NjL0ZsYXgvbWFzdGVyL3RyYWluaW5nL21hdGVyaWFsL2ltYWdlcy9mcmFnbWVudF9leGFtcGxlLnBuZyIsImV4cGlyZXMiOjEzOTc2NTU3NDF9--7738d8a57a8325c09300fb14f236029d6f30ca9d)
 
 The "Header" and the "Button" **Fragment** will be defined in the common.xml file so that they can be reused through out the whole application.
 
