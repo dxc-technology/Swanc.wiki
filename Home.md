@@ -36,7 +36,7 @@ However if you just want to jump into coding examples, please look at:
 
 * [Simple Fragment Example](https://github.com/csc/Flax/wiki/Simple-Fragment-Example)
 
-* [Simple Circle Example](https://github.com/mmascord/Flax/wiki/Simple-Circle-Example)
+* [Simple Circle Example](https://github.com/csc/Flax/wiki/Simple-Circle-Example)
 
 * [Simple Polygon Example](https://github.com/csc/Flax/wiki/Simple-Polygon-Example)
 
