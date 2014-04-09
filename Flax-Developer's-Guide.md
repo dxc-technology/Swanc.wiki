@@ -146,7 +146,7 @@ Note: A currently moving widget has the highest priority and is always drawn on 
 
 So let us imagine that we want to draw three rectangles on top of each other, as shown.
 
-![](https://raw.githubusercontent.com/csc/Flax/master/training/material/images/layers.png?token=6444768__eyJzY29wZSI6IlJhd0Jsb2I6bW1hc2NvcmQvRmxheC9tYXN0ZXIvdHJhaW5pbmcvbWF0ZXJpYWwvaW1hZ2VzL2xheWVycy5wbmciLCJleHBpcmVzIjoxMzk3MTQyNTQ2fQ%3D%3D--05ae30b7ba676a913f4d9718262957aaa25b5639)
+![](https://raw.githubusercontent.com/csc/Flax/master/training/material/images/layers.png?token=6444768__eyJzY29wZSI6IlJhd0Jsb2I6Y3NjL0ZsYXgvbWFzdGVyL3RyYWluaW5nL21hdGVyaWFsL2ltYWdlcy9sYXllcnMucG5nIiwiZXhwaXJlcyI6MTM5NzY1NTEyN30%3D--4aa316453b89c4a8940f708c348e204486a28b55)
 
 The pink rectangle was assigned the **l** = 1, the yellow **l** = 2 and the blue **l** = 3.  The higher layers are drawn on top of the lower layers.
 
@@ -176,7 +176,7 @@ As is clearly shown, the layers are relevant to the parent widget.  And the frag
 
 The **x** and **y** attributes specify the position of the widget, compared to its parent widget as specified in the parent attribute.  The **x** and **y** refer to the top left of the parent component as 0 and 0.  So **x** refers to the horizontal axis or going from left to right and **y** refers to the vertical axis or going from top to bottom as shown for the **Screen widget* of 1024 by 600.
 
-![](https://raw.githubusercontent.com/mmascord/Flax/master/training/material/images/x_and_y.png?token=6444768__eyJzY29wZSI6IlJhd0Jsb2I6bW1hc2NvcmQvRmxheC9tYXN0ZXIvdHJhaW5pbmcvbWF0ZXJpYWwvaW1hZ2VzL3hfYW5kX3kucG5nIiwiZXhwaXJlcyI6MTM5NzE0MzAyNn0%3D--4bd31a2c7b7a2103fee7ed79b88a512a742e631f)
+![](https://raw.githubusercontent.com/csc/Flax/master/training/material/images/x_and_y.png?token=6444768__eyJzY29wZSI6IlJhd0Jsb2I6Y3NjL0ZsYXgvbWFzdGVyL3RyYWluaW5nL21hdGVyaWFsL2ltYWdlcy94X2FuZF95LnBuZyIsImV4cGlyZXMiOjEzOTc2NTUyMjF9--1cef819b9ff15bd47c1cb5daf5b4f1412c8d4832)
 
 When adding a widget to the Screen or composite widget it is possible to specify the **x** and **y** position in pixels or percentages.  Each widget has a specific add function that is used to create the widget.  As part of the add function we pass in the **x** and **y** position.  It is only possible to specify the percentage in the add function.  Once the widget has been created we can only change the **x** and **y** attribute by its pixel position.
 
@@ -210,50 +210,50 @@ Instead of using **x** and **y** attributes to position the widgets, it is possi
 
 ### AlignHoz=LEFT
 
-![](https://raw.githubusercontent.com/mmascord/Flax/master/training/material/images/align_hoz_left.png?token=6444768__eyJzY29wZSI6IlJhd0Jsb2I6bW1hc2NvcmQvRmxheC9tYXN0ZXIvdHJhaW5pbmcvbWF0ZXJpYWwvaW1hZ2VzL2FsaWduX2hvel9sZWZ0LnBuZyIsImV4cGlyZXMiOjEzOTcxNDM2MjJ9--4f8216f1d1fbb8cf79b6af18d2ee70dd15b6e6fa)
+![](https://raw.githubusercontent.com/csc/Flax/master/training/material/images/align_hoz_left.png?token=6444768__eyJzY29wZSI6IlJhd0Jsb2I6Y3NjL0ZsYXgvbWFzdGVyL3RyYWluaW5nL21hdGVyaWFsL2ltYWdlcy9hbGlnbl9ob3pfbGVmdC5wbmciLCJleHBpcmVzIjoxMzk3NjU1MjUxfQ%3D%3D--7edb0aff0556ebb24835dd4746e81d29f35e508e)
 
 ### AlignHoz=CENTER
 
-![](https://raw.githubusercontent.com/mmascord/Flax/master/training/material/images/align_hoz_center.png?token=6444768__eyJzY29wZSI6IlJhd0Jsb2I6bW1hc2NvcmQvRmxheC9tYXN0ZXIvdHJhaW5pbmcvbWF0ZXJpYWwvaW1hZ2VzL2FsaWduX2hvel9jZW50ZXIucG5nIiwiZXhwaXJlcyI6MTM5NzE0MzY2MX0%3D--69d710dab855e9349d694712237f4038777eb550)
+![](https://raw.githubusercontent.com/csc/Flax/master/training/material/images/align_hoz_center.png?token=6444768__eyJzY29wZSI6IlJhd0Jsb2I6Y3NjL0ZsYXgvbWFzdGVyL3RyYWluaW5nL21hdGVyaWFsL2ltYWdlcy9hbGlnbl9ob3pfY2VudGVyLnBuZyIsImV4cGlyZXMiOjEzOTc2NTUyNzd9--def9c63ed63755728956e83fe3ee854ce70d0895)
 
 ### AlignHoz=RIGHT
 
-![](https://raw.githubusercontent.com/mmascord/Flax/master/training/material/images/align_hoz_right.png?token=6444768__eyJzY29wZSI6IlJhd0Jsb2I6bW1hc2NvcmQvRmxheC9tYXN0ZXIvdHJhaW5pbmcvbWF0ZXJpYWwvaW1hZ2VzL2FsaWduX2hvel9yaWdodC5wbmciLCJleHBpcmVzIjoxMzk3MTQzNjg2fQ%3D%3D--8fbea4bb333a76b78bebce0de6f89b091d8fa51d)
+![](https://raw.githubusercontent.com/csc/Flax/master/training/material/images/align_hoz_right.png?token=6444768__eyJzY29wZSI6IlJhd0Jsb2I6Y3NjL0ZsYXgvbWFzdGVyL3RyYWluaW5nL21hdGVyaWFsL2ltYWdlcy9hbGlnbl9ob3pfcmlnaHQucG5nIiwiZXhwaXJlcyI6MTM5NzY1NTMwMH0%3D--923bc23b18541e91b84db04644d7cb5cc55b7d4c)
 
 The blue fragment has been aligned to the very edge of the black fragment in the left and right example.  It may be necessary to align the blue fragment to the left or right but with some spacing.  This is possible with the **AlignSpacingHoz** attribute, this attribute is set with pixel value of the spacing.  Two examples are shown here:
 
 ### AlignHoz=LEFT, AlignSpacingHoz=20
 
-![](https://raw.githubusercontent.com/mmascord/Flax/master/training/material/images/align_hoz_left_20.png?token=6444768__eyJzY29wZSI6IlJhd0Jsb2I6bW1hc2NvcmQvRmxheC9tYXN0ZXIvdHJhaW5pbmcvbWF0ZXJpYWwvaW1hZ2VzL2FsaWduX2hvel9sZWZ0XzIwLnBuZyIsImV4cGlyZXMiOjEzOTcxNDM4ODh9--b4c21eb504863661c943784b402554d72e218242)
+![](https://raw.githubusercontent.com/csc/Flax/master/training/material/images/align_hoz_left_20.png?token=6444768__eyJzY29wZSI6IlJhd0Jsb2I6Y3NjL0ZsYXgvbWFzdGVyL3RyYWluaW5nL21hdGVyaWFsL2ltYWdlcy9hbGlnbl9ob3pfbGVmdF8yMC5wbmciLCJleHBpcmVzIjoxMzk3NjU1MzI3fQ%3D%3D--776b0a77c63a15e7038b7a6aa39dcd35b1c87889)
 
 ### AlignHoz=RIGHT, AlignSpacingHoz=20
 
-![](https://raw.githubusercontent.com/mmascord/Flax/master/training/material/images/align_hoz_right_20.png?token=6444768__eyJzY29wZSI6IlJhd0Jsb2I6bW1hc2NvcmQvRmxheC9tYXN0ZXIvdHJhaW5pbmcvbWF0ZXJpYWwvaW1hZ2VzL2FsaWduX2hvel9yaWdodF8yMC5wbmciLCJleHBpcmVzIjoxMzk3MTQzOTI0fQ%3D%3D--29692270a139c3084ab1ed3d15913249c7d12938)
+![](https://raw.githubusercontent.com/csc/Flax/master/training/material/images/align_hoz_right_20.png?token=6444768__eyJzY29wZSI6IlJhd0Jsb2I6Y3NjL0ZsYXgvbWFzdGVyL3RyYWluaW5nL21hdGVyaWFsL2ltYWdlcy9hbGlnbl9ob3pfcmlnaHRfMjAucG5nIiwiZXhwaXJlcyI6MTM5NzY1NTM1NX0%3D--4208a238f113870f6a9df0a4112676ad64484792)
 
 **AlignVert**, aligns the widget vertically within its parent it can take three values these are **TOP**, **BOTTOM** and **CENTER**.  The **TOP** value will align the top edge of this widget to the top edge of its parent.  The **BOTTOM** value will align the bottom edge of this widget to the bottom edge of its parent.  The **CENTER** value aligns the widget to the center of its parent.  The examples below show how a blue fragment is positioned within its parent, which is the black fragment:
 
 ### AlignVert=TOP
 
-![](https://raw.githubusercontent.com/mmascord/Flax/master/training/material/images/align_vert_top.png?token=6444768__eyJzY29wZSI6IlJhd0Jsb2I6bW1hc2NvcmQvRmxheC9tYXN0ZXIvdHJhaW5pbmcvbWF0ZXJpYWwvaW1hZ2VzL2FsaWduX3ZlcnRfdG9wLnBuZyIsImV4cGlyZXMiOjEzOTcxNDQ0NTd9--51d4310a82942adb52975ee32b49d7c40ca9c85c)
+![](https://raw.githubusercontent.com/csc/Flax/master/training/material/images/align_vert_top.png?token=6444768__eyJzY29wZSI6IlJhd0Jsb2I6Y3NjL0ZsYXgvbWFzdGVyL3RyYWluaW5nL21hdGVyaWFsL2ltYWdlcy9hbGlnbl92ZXJ0X3RvcC5wbmciLCJleHBpcmVzIjoxMzk3NjU1MzgwfQ%3D%3D--545733ef2ef1c914349a33e14686309727a553f3)
 
 ### AlignVert=BOTTOM
 
-![](https://raw.githubusercontent.com/mmascord/Flax/master/training/material/images/align_vert_bottom.png?token=6444768__eyJzY29wZSI6IlJhd0Jsb2I6bW1hc2NvcmQvRmxheC9tYXN0ZXIvdHJhaW5pbmcvbWF0ZXJpYWwvaW1hZ2VzL2FsaWduX3ZlcnRfYm90dG9tLnBuZyIsImV4cGlyZXMiOjEzOTcxNDQ0ODl9--ad2d288e14cfe6ad2fdc0d2d7a8d5ca77d30908c)
+![](https://raw.githubusercontent.com/csc/Flax/master/training/material/images/align_vert_bottom.png?token=6444768__eyJzY29wZSI6IlJhd0Jsb2I6Y3NjL0ZsYXgvbWFzdGVyL3RyYWluaW5nL21hdGVyaWFsL2ltYWdlcy9hbGlnbl92ZXJ0X2JvdHRvbS5wbmciLCJleHBpcmVzIjoxMzk3NjU1NDAxfQ%3D%3D--cff474676a9f3b8c188959eac98059e3ad5fa669)
 
 ### AlignVert=CENTER
 
-![](https://raw.githubusercontent.com/mmascord/Flax/master/training/material/images/align_vert_center.png?token=6444768__eyJzY29wZSI6IlJhd0Jsb2I6bW1hc2NvcmQvRmxheC9tYXN0ZXIvdHJhaW5pbmcvbWF0ZXJpYWwvaW1hZ2VzL2FsaWduX3ZlcnRfY2VudGVyLnBuZyIsImV4cGlyZXMiOjEzOTcxNDQ1MjR9--ccaf793a1d8df4acb248bc2403c133023e4bc329)
+![](https://raw.githubusercontent.com/csc/Flax/master/training/material/images/align_vert_center.png?token=6444768__eyJzY29wZSI6IlJhd0Jsb2I6Y3NjL0ZsYXgvbWFzdGVyL3RyYWluaW5nL21hdGVyaWFsL2ltYWdlcy9hbGlnbl92ZXJ0X2NlbnRlci5wbmciLCJleHBpcmVzIjoxMzk3NjU1NDIzfQ%3D%3D--0427360c693bc88e62a21271d9bbdcae268e09d0)
 
 The blue fragment has been aligned to the very edge of the black fragment in the 
 top and bottom example.  It may be necessary to align the blue fragment to the top or bottom but with some spacing.  This is possible with the **AlignSpacingVert** attribute, this attribute is set with pixel value of the spacing.  Two examples are shown here:
 
 ### AlignVert=TOP, AlignSpacingVert=10
 
-![](https://raw.githubusercontent.com/mmascord/Flax/master/training/material/images/align_vert_top_20.png?token=6444768__eyJzY29wZSI6IlJhd0Jsb2I6bW1hc2NvcmQvRmxheC9tYXN0ZXIvdHJhaW5pbmcvbWF0ZXJpYWwvaW1hZ2VzL2FsaWduX3ZlcnRfdG9wXzIwLnBuZyIsImV4cGlyZXMiOjEzOTcxNDQ1ODF9--8907f62ad81edbc9d92dd8bb690ada2e26676bcc)
+![](https://raw.githubusercontent.com/csc/Flax/master/training/material/images/align_vert_top_20.png?token=6444768__eyJzY29wZSI6IlJhd0Jsb2I6Y3NjL0ZsYXgvbWFzdGVyL3RyYWluaW5nL21hdGVyaWFsL2ltYWdlcy9hbGlnbl92ZXJ0X3RvcF8yMC5wbmciLCJleHBpcmVzIjoxMzk3NjU1NDQ2fQ%3D%3D--9a8f5a1317d522c732cdc4ab4ee147331b4fb5cb)
 
 ### AlignVert=BOTTOM, AlignSpacingVert=10
 
-![](https://raw.githubusercontent.com/mmascord/Flax/master/training/material/images/align_vert_bottom_20.png?token=6444768__eyJzY29wZSI6IlJhd0Jsb2I6bW1hc2NvcmQvRmxheC9tYXN0ZXIvdHJhaW5pbmcvbWF0ZXJpYWwvaW1hZ2VzL2FsaWduX3ZlcnRfYm90dG9tXzIwLnBuZyIsImV4cGlyZXMiOjEzOTcxNDQ2MTd9--081c5bf51fcb5eb8c6e0f5bad3762ffed38c983d)
+![](https://raw.githubusercontent.com/csc/Flax/master/training/material/images/align_vert_bottom_20.png?token=6444768__eyJzY29wZSI6IlJhd0Jsb2I6Y3NjL0ZsYXgvbWFzdGVyL3RyYWluaW5nL21hdGVyaWFsL2ltYWdlcy9hbGlnbl92ZXJ0X2JvdHRvbV8yMC5wbmciLCJleHBpcmVzIjoxMzk3NjU1NDgxfQ%3D%3D--cc132f4f3836b862e6306e8444f02c5de752db7c)
 
 **Alignment Notes:**
 * If the widget has been set with an **x** value and an **alignHoz** value, the **alignHoz** value will always override the **x** value.  The **x** value will be ignored.
