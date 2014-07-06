@@ -1,6 +1,6 @@
 # Pre-requisites
 
-To develop with Flax it is necessary to have some understanding of the following technologies:
+To develop with Swanc it is necessary to have some understanding of the following technologies:
 
 * HTML5.  (Basic knowledge)
 * JavaScript.
@@ -8,21 +8,21 @@ To develop with Flax it is necessary to have some understanding of the following
 
 # Introduction
 
-Flax was developed by Marcus Mascord of CSC (mmascord2@csc.com).  
+Swanc was developed by Marcus Mascord of CSC (mmascord2@csc.com).  
 
-Flax is to be used with the HTML5 canvas tag.  Flax is a HTML5 canvas framework and the main part of the framework is contained within a single JavaScript file called "mm.js".
+Swanc is to be used with the HTML5 canvas tag.  Swanc is a HTML5 canvas framework and the main part of the framework is contained within a single JavaScript file called "mm.js".
 
 The HTML5 canvas, is a rectangle canvas that is added to a HTML page.  The HTML5 canvas is primarily used for very graphical interactive applications such as games, graphs and animations etc.
 
 The problem with the HTML5 canvas, is that the development time can be quite high. This is because it is just a blank canvas that the developer has to draw on.  This can lead to high development time.  
 
-Using Flax, the development time needed for the HTML5 canvas is greatly reduced.  
+Using Swanc, the development time needed for the HTML5 canvas is greatly reduced.  
 
-Flax is designed for mobile devices with touch screens such as tablets and smart phones.  Flax will work within standard desktop browser such as FireFox, Chrome and Safari.  As it is specifically designed for touch screens some of the interfaces may seem strange to a user with a mouse.
+Swanc is designed for mobile devices with touch screens such as tablets and smart phones.  Swanc will work within standard desktop browser such as FireFox, Chrome and Safari.  As it is specifically designed for touch screens some of the interfaces may seem strange to a user with a mouse.
 
 # Getting Started
 
-To use Flax, the HTML5 page such as index.html must contain the following skeleton as shown:
+To use Swanc, the HTML5 page such as index.html must contain the following skeleton as shown:
 
 ```
 <!DOCTYPE html>    
@@ -41,7 +41,7 @@ To use Flax, the HTML5 page such as index.html must contain the following skelet
 </html>
 ```
 
-In the `<head>` tag it is necessary to include the “mm.css” stylesheet and “mm.js” and “mm_ios.js” script.  The “mm.js” script contains the bulk of the Flax API.  The “mm_ios.js” is specific to the iOS operating system, please select the correct file as shown in the following table for the OS the development is for:
+In the `<head>` tag it is necessary to include the “mm.css” stylesheet and “mm.js” and “mm_ios.js” script.  The “mm.js” script contains the bulk of the Swanc API.  The “mm_ios.js” is specific to the iOS operating system, please select the correct file as shown in the following table for the OS the development is for:
 
 Operating System | JavaScript File
 --- | --- 
@@ -82,13 +82,13 @@ The `<div>` tag with the id equal to “dpi”, must be included.  The id must b
 
 # Widgets
 
-Flax comes with a set of widgets.  A widget is a reusable piece of UI. 
+Swanc comes with a set of widgets.  A widget is a reusable piece of UI. 
 
 There are two types of widgets a **normal widget** and a **container widget**.
 
 A **container widget** is exactly the same as a **normal widget** the only difference is that it can contain other widgets within it.  In the documentation from now on when I refer to a widget, I may be referring to a **normal widget** or **container widget**. 
 
-This version of Flax contains the following widgets:
+This version of Swanc contains the following widgets:
 
 ### Normal Widget:
 * Text
@@ -113,9 +113,9 @@ The **Screen widget** needs specific explanation.  The HTML5 tag has been specif
 <canvas id="canvasName" width="320px" height="480px"></canvas>
 ```	
 
-The page will have a rectangular canvas with the width of 320, and the height of 480.  When initialising Flax it is necessary to pass in the id of the canvas to be used, in this case “canvasName”.
+The page will have a rectangular canvas with the width of 320, and the height of 480.  When initialising Swanc it is necessary to pass in the id of the canvas to be used, in this case “canvasName”.
 
-Flax will automatically create the **Screen widget** on initialisation.  This is the representation of the canvas, within Flax.  
+Swanc will automatically create the **Screen widget** on initialisation.  This is the representation of the canvas, within Swanc.  
 
 Every widget we add will be added to the Screen widget.  For that reason the **Screen widget** is a container widget because it contains other widgets.
 
@@ -146,7 +146,7 @@ Note: A currently moving widget has the highest priority and is always drawn on 
 
 So let us imagine that we want to draw three rectangles on top of each other, as shown.
 
-![](https://raw.githubusercontent.com/csc/Flax/master/training/material/images/layers.png?token=6444768__eyJzY29wZSI6IlJhd0Jsb2I6Y3NjL0ZsYXgvbWFzdGVyL3RyYWluaW5nL21hdGVyaWFsL2ltYWdlcy9sYXllcnMucG5nIiwiZXhwaXJlcyI6MTM5NzY1NTEyN30%3D--4aa316453b89c4a8940f708c348e204486a28b55)
+![](https://raw.githubusercontent.com/csc/Swanc/master/training/material/images/layers.png?token=6444768__eyJzY29wZSI6IlJhd0Jsb2I6Y3NjL0ZsYXgvbWFzdGVyL3RyYWluaW5nL21hdGVyaWFsL2ltYWdlcy9sYXllcnMucG5nIiwiZXhwaXJlcyI6MTM5NzY1NTEyN30%3D--4aa316453b89c4a8940f708c348e204486a28b55)
 
 The pink rectangle was assigned the **l** = 1, the yellow **l** = 2 and the blue **l** = 3.  The higher layers are drawn on top of the lower layers.
 
@@ -176,7 +176,7 @@ As is clearly shown, the layers are relevant to the parent widget.  And the frag
 
 The **x** and **y** attributes specify the position of the widget, compared to its parent widget as specified in the parent attribute.  The **x** and **y** refer to the top left of the parent component as 0 and 0.  So **x** refers to the horizontal axis or going from left to right and **y** refers to the vertical axis or going from top to bottom as shown for the **Screen widget* of 1024 by 600.
 
-![](https://raw.githubusercontent.com/csc/Flax/master/training/material/images/x_and_y.png?token=6444768__eyJzY29wZSI6IlJhd0Jsb2I6Y3NjL0ZsYXgvbWFzdGVyL3RyYWluaW5nL21hdGVyaWFsL2ltYWdlcy94X2FuZF95LnBuZyIsImV4cGlyZXMiOjEzOTc2NTUyMjF9--1cef819b9ff15bd47c1cb5daf5b4f1412c8d4832)
+![](https://raw.githubusercontent.com/csc/Swanc/master/training/material/images/x_and_y.png?token=6444768__eyJzY29wZSI6IlJhd0Jsb2I6Y3NjL0ZsYXgvbWFzdGVyL3RyYWluaW5nL21hdGVyaWFsL2ltYWdlcy94X2FuZF95LnBuZyIsImV4cGlyZXMiOjEzOTc2NTUyMjF9--1cef819b9ff15bd47c1cb5daf5b4f1412c8d4832)
 
 When adding a widget to the Screen or composite widget it is possible to specify the **x** and **y** position in pixels or percentages.  Each widget has a specific add function that is used to create the widget.  As part of the add function we pass in the **x** and **y** position.  It is only possible to specify the percentage in the add function.  Once the widget has been created we can only change the **x** and **y** attribute by its pixel position.
 
@@ -210,50 +210,50 @@ Instead of using **x** and **y** attributes to position the widgets, it is possi
 
 ### AlignHoz=LEFT
 
-![](https://raw.githubusercontent.com/csc/Flax/master/training/material/images/align_hoz_left.png?token=6444768__eyJzY29wZSI6IlJhd0Jsb2I6Y3NjL0ZsYXgvbWFzdGVyL3RyYWluaW5nL21hdGVyaWFsL2ltYWdlcy9hbGlnbl9ob3pfbGVmdC5wbmciLCJleHBpcmVzIjoxMzk3NjU1MjUxfQ%3D%3D--7edb0aff0556ebb24835dd4746e81d29f35e508e)
+![](https://raw.githubusercontent.com/csc/Swanc/master/training/material/images/align_hoz_left.png?token=6444768__eyJzY29wZSI6IlJhd0Jsb2I6Y3NjL0ZsYXgvbWFzdGVyL3RyYWluaW5nL21hdGVyaWFsL2ltYWdlcy9hbGlnbl9ob3pfbGVmdC5wbmciLCJleHBpcmVzIjoxMzk3NjU1MjUxfQ%3D%3D--7edb0aff0556ebb24835dd4746e81d29f35e508e)
 
 ### AlignHoz=CENTER
 
-![](https://raw.githubusercontent.com/csc/Flax/master/training/material/images/align_hoz_center.png?token=6444768__eyJzY29wZSI6IlJhd0Jsb2I6Y3NjL0ZsYXgvbWFzdGVyL3RyYWluaW5nL21hdGVyaWFsL2ltYWdlcy9hbGlnbl9ob3pfY2VudGVyLnBuZyIsImV4cGlyZXMiOjEzOTc2NTUyNzd9--def9c63ed63755728956e83fe3ee854ce70d0895)
+![](https://raw.githubusercontent.com/csc/Swanc/master/training/material/images/align_hoz_center.png?token=6444768__eyJzY29wZSI6IlJhd0Jsb2I6Y3NjL0ZsYXgvbWFzdGVyL3RyYWluaW5nL21hdGVyaWFsL2ltYWdlcy9hbGlnbl9ob3pfY2VudGVyLnBuZyIsImV4cGlyZXMiOjEzOTc2NTUyNzd9--def9c63ed63755728956e83fe3ee854ce70d0895)
 
 ### AlignHoz=RIGHT
 
-![](https://raw.githubusercontent.com/csc/Flax/master/training/material/images/align_hoz_right.png?token=6444768__eyJzY29wZSI6IlJhd0Jsb2I6Y3NjL0ZsYXgvbWFzdGVyL3RyYWluaW5nL21hdGVyaWFsL2ltYWdlcy9hbGlnbl9ob3pfcmlnaHQucG5nIiwiZXhwaXJlcyI6MTM5NzY1NTMwMH0%3D--923bc23b18541e91b84db04644d7cb5cc55b7d4c)
+![](https://raw.githubusercontent.com/csc/Swanc/master/training/material/images/align_hoz_right.png?token=6444768__eyJzY29wZSI6IlJhd0Jsb2I6Y3NjL0ZsYXgvbWFzdGVyL3RyYWluaW5nL21hdGVyaWFsL2ltYWdlcy9hbGlnbl9ob3pfcmlnaHQucG5nIiwiZXhwaXJlcyI6MTM5NzY1NTMwMH0%3D--923bc23b18541e91b84db04644d7cb5cc55b7d4c)
 
 The blue fragment has been aligned to the very edge of the black fragment in the left and right example.  It may be necessary to align the blue fragment to the left or right but with some spacing.  This is possible with the **AlignSpacingHoz** attribute, this attribute is set with pixel value of the spacing.  Two examples are shown here:
 
 ### AlignHoz=LEFT, AlignSpacingHoz=20
 
-![](https://raw.githubusercontent.com/csc/Flax/master/training/material/images/align_hoz_left_20.png?token=6444768__eyJzY29wZSI6IlJhd0Jsb2I6Y3NjL0ZsYXgvbWFzdGVyL3RyYWluaW5nL21hdGVyaWFsL2ltYWdlcy9hbGlnbl9ob3pfbGVmdF8yMC5wbmciLCJleHBpcmVzIjoxMzk3NjU1MzI3fQ%3D%3D--776b0a77c63a15e7038b7a6aa39dcd35b1c87889)
+![](https://raw.githubusercontent.com/csc/Swanc/master/training/material/images/align_hoz_left_20.png?token=6444768__eyJzY29wZSI6IlJhd0Jsb2I6Y3NjL0ZsYXgvbWFzdGVyL3RyYWluaW5nL21hdGVyaWFsL2ltYWdlcy9hbGlnbl9ob3pfbGVmdF8yMC5wbmciLCJleHBpcmVzIjoxMzk3NjU1MzI3fQ%3D%3D--776b0a77c63a15e7038b7a6aa39dcd35b1c87889)
 
 ### AlignHoz=RIGHT, AlignSpacingHoz=20
 
-![](https://raw.githubusercontent.com/csc/Flax/master/training/material/images/align_hoz_right_20.png?token=6444768__eyJzY29wZSI6IlJhd0Jsb2I6Y3NjL0ZsYXgvbWFzdGVyL3RyYWluaW5nL21hdGVyaWFsL2ltYWdlcy9hbGlnbl9ob3pfcmlnaHRfMjAucG5nIiwiZXhwaXJlcyI6MTM5NzY1NTM1NX0%3D--4208a238f113870f6a9df0a4112676ad64484792)
+![](https://raw.githubusercontent.com/csc/Swanc/master/training/material/images/align_hoz_right_20.png?token=6444768__eyJzY29wZSI6IlJhd0Jsb2I6Y3NjL0ZsYXgvbWFzdGVyL3RyYWluaW5nL21hdGVyaWFsL2ltYWdlcy9hbGlnbl9ob3pfcmlnaHRfMjAucG5nIiwiZXhwaXJlcyI6MTM5NzY1NTM1NX0%3D--4208a238f113870f6a9df0a4112676ad64484792)
 
 **AlignVert**, aligns the widget vertically within its parent it can take three values these are **TOP**, **BOTTOM** and **CENTER**.  The **TOP** value will align the top edge of this widget to the top edge of its parent.  The **BOTTOM** value will align the bottom edge of this widget to the bottom edge of its parent.  The **CENTER** value aligns the widget to the center of its parent.  The examples below show how a blue fragment is positioned within its parent, which is the black fragment:
 
 ### AlignVert=TOP
 
-![](https://raw.githubusercontent.com/csc/Flax/master/training/material/images/align_vert_top.png?token=6444768__eyJzY29wZSI6IlJhd0Jsb2I6Y3NjL0ZsYXgvbWFzdGVyL3RyYWluaW5nL21hdGVyaWFsL2ltYWdlcy9hbGlnbl92ZXJ0X3RvcC5wbmciLCJleHBpcmVzIjoxMzk3NjU1MzgwfQ%3D%3D--545733ef2ef1c914349a33e14686309727a553f3)
+![](https://raw.githubusercontent.com/csc/Swanc/master/training/material/images/align_vert_top.png?token=6444768__eyJzY29wZSI6IlJhd0Jsb2I6Y3NjL0ZsYXgvbWFzdGVyL3RyYWluaW5nL21hdGVyaWFsL2ltYWdlcy9hbGlnbl92ZXJ0X3RvcC5wbmciLCJleHBpcmVzIjoxMzk3NjU1MzgwfQ%3D%3D--545733ef2ef1c914349a33e14686309727a553f3)
 
 ### AlignVert=BOTTOM
 
-![](https://raw.githubusercontent.com/csc/Flax/master/training/material/images/align_vert_bottom.png?token=6444768__eyJzY29wZSI6IlJhd0Jsb2I6Y3NjL0ZsYXgvbWFzdGVyL3RyYWluaW5nL21hdGVyaWFsL2ltYWdlcy9hbGlnbl92ZXJ0X2JvdHRvbS5wbmciLCJleHBpcmVzIjoxMzk3NjU1NDAxfQ%3D%3D--cff474676a9f3b8c188959eac98059e3ad5fa669)
+![](https://raw.githubusercontent.com/csc/Swanc/master/training/material/images/align_vert_bottom.png?token=6444768__eyJzY29wZSI6IlJhd0Jsb2I6Y3NjL0ZsYXgvbWFzdGVyL3RyYWluaW5nL21hdGVyaWFsL2ltYWdlcy9hbGlnbl92ZXJ0X2JvdHRvbS5wbmciLCJleHBpcmVzIjoxMzk3NjU1NDAxfQ%3D%3D--cff474676a9f3b8c188959eac98059e3ad5fa669)
 
 ### AlignVert=CENTER
 
-![](https://raw.githubusercontent.com/csc/Flax/master/training/material/images/align_vert_center.png?token=6444768__eyJzY29wZSI6IlJhd0Jsb2I6Y3NjL0ZsYXgvbWFzdGVyL3RyYWluaW5nL21hdGVyaWFsL2ltYWdlcy9hbGlnbl92ZXJ0X2NlbnRlci5wbmciLCJleHBpcmVzIjoxMzk3NjU1NDIzfQ%3D%3D--0427360c693bc88e62a21271d9bbdcae268e09d0)
+![](https://raw.githubusercontent.com/csc/Swanc/master/training/material/images/align_vert_center.png?token=6444768__eyJzY29wZSI6IlJhd0Jsb2I6Y3NjL0ZsYXgvbWFzdGVyL3RyYWluaW5nL21hdGVyaWFsL2ltYWdlcy9hbGlnbl92ZXJ0X2NlbnRlci5wbmciLCJleHBpcmVzIjoxMzk3NjU1NDIzfQ%3D%3D--0427360c693bc88e62a21271d9bbdcae268e09d0)
 
 The blue fragment has been aligned to the very edge of the black fragment in the 
 top and bottom example.  It may be necessary to align the blue fragment to the top or bottom but with some spacing.  This is possible with the **AlignSpacingVert** attribute, this attribute is set with pixel value of the spacing.  Two examples are shown here:
 
 ### AlignVert=TOP, AlignSpacingVert=10
 
-![](https://raw.githubusercontent.com/csc/Flax/master/training/material/images/align_vert_top_20.png?token=6444768__eyJzY29wZSI6IlJhd0Jsb2I6Y3NjL0ZsYXgvbWFzdGVyL3RyYWluaW5nL21hdGVyaWFsL2ltYWdlcy9hbGlnbl92ZXJ0X3RvcF8yMC5wbmciLCJleHBpcmVzIjoxMzk3NjU1NDQ2fQ%3D%3D--9a8f5a1317d522c732cdc4ab4ee147331b4fb5cb)
+![](https://raw.githubusercontent.com/csc/Swanc/master/training/material/images/align_vert_top_20.png?token=6444768__eyJzY29wZSI6IlJhd0Jsb2I6Y3NjL0ZsYXgvbWFzdGVyL3RyYWluaW5nL21hdGVyaWFsL2ltYWdlcy9hbGlnbl92ZXJ0X3RvcF8yMC5wbmciLCJleHBpcmVzIjoxMzk3NjU1NDQ2fQ%3D%3D--9a8f5a1317d522c732cdc4ab4ee147331b4fb5cb)
 
 ### AlignVert=BOTTOM, AlignSpacingVert=10
 
-![](https://raw.githubusercontent.com/csc/Flax/master/training/material/images/align_vert_bottom_20.png?token=6444768__eyJzY29wZSI6IlJhd0Jsb2I6Y3NjL0ZsYXgvbWFzdGVyL3RyYWluaW5nL21hdGVyaWFsL2ltYWdlcy9hbGlnbl92ZXJ0X2JvdHRvbV8yMC5wbmciLCJleHBpcmVzIjoxMzk3NjU1NDgxfQ%3D%3D--cc132f4f3836b862e6306e8444f02c5de752db7c)
+![](https://raw.githubusercontent.com/csc/Swanc/master/training/material/images/align_vert_bottom_20.png?token=6444768__eyJzY29wZSI6IlJhd0Jsb2I6Y3NjL0ZsYXgvbWFzdGVyL3RyYWluaW5nL21hdGVyaWFsL2ltYWdlcy9hbGlnbl92ZXJ0X2JvdHRvbV8yMC5wbmciLCJleHBpcmVzIjoxMzk3NjU1NDgxfQ%3D%3D--cc132f4f3836b862e6306e8444f02c5de752db7c)
 
 **Alignment Notes:**
 * If the widget has been set with an **x** value and an **alignHoz** value, the **alignHoz** value will always override the **x** value.  The **x** value will be ignored.
@@ -264,13 +264,13 @@ top and bottom example.  It may be necessary to align the blue fragment to the t
 
 # MVC – Layout Overview
 
-It is possible to code all of the application using just JavaScript code with the Flax API, however this is not recommended.  
+It is possible to code all of the application using just JavaScript code with the Swanc API, however this is not recommended.  
 
-Flax allows for all UI widgets to be configured using XML.  This leads to good separation of the view from the controller code.  It is easy to change the appearance of the UI in XML without changing the underlying JavaScript code.
+Swanc allows for all UI widgets to be configured using XML.  This leads to good separation of the view from the controller code.  It is easy to change the appearance of the UI in XML without changing the underlying JavaScript code.
 
 An example of this would be a button widget.  It is possible to define the colour, text, position and size of the button widget in XML.  The action when the user presses the button is a function within JavaScript code.   Therefore it is possible for the developer to change the colour, text, position and size of the button without changing the underlying code.
 
-A Flax application is build using a number of different XML files, including:
+A Swanc application is build using a number of different XML files, including:
 
 XML File | Description
 --- | --- 	
@@ -469,7 +469,7 @@ An application typically only has one page flow, but it is possible to have more
 
 It is not necessary for a PageFlow to completely fill the screen.  So the page flow can be considered a section of a screen like a fragment.  The difference being that the pageflow contains pages.   
 
-Page flows are important to Flax they get they have their own XML file. 
+Page flows are important to Swanc they get they have their own XML file. 
 
 Let us have a look at a pageflow.xml file example for an application with 2 pages.  Page1 and Page2, the pageflow.xml file is:
 
@@ -562,15 +562,15 @@ Page2 will contain another BlueButton that closes the page, and returns the view
 </Widget>
 ```
 
-Flax Modules
+Swanc Modules
 
-Flax API is contained within the mm.js file.  This file uses the JavaScript Module Pattern.  The Flax API is split up into a number of modules to organize the code.  These modules are:
+Swanc API is contained within the mm.js file.  This file uses the JavaScript Module Pattern.  The Swanc API is split up into a number of modules to organize the code.  These modules are:
 
 
 Module | Description
  --- | ---
-App | This is an important module in that it handles, what may be called as Controller events such as starting the Flax.  It can be considered a Façade to the Flax API as this is the module that will be used to access many of the Flax functions from your application JavaScript code. 
-FW | This module contains all the main functions for the Flax framework.  This can be considered the workhorse of Flax.  It may be necessary on occasions to use the functions within it from your application, but these will be rare.  This therefore is for internal use only.
+App | This is an important module in that it handles, what may be called as Controller events such as starting the Swanc.  It can be considered a Façade to the Swanc API as this is the module that will be used to access many of the Swanc functions from your application JavaScript code. 
+FW | This module contains all the main functions for the Swanc framework.  This can be considered the workhorse of Swanc.  It may be necessary on occasions to use the functions within it from your application, but these will be rare.  This therefore is for internal use only.
 MovingTargets |	This module contains the functions that are necessary for drag and drop functionalities.  This is for internal use and will only on rare occasions need to be used from your application.
 Container | These functions are used to handle container widgets.  This is for internal use and will only on rare occasions need to be used from your application.
 Widgets	| Provides generic functions that are used by all widgets.  This is for internal use and will only on rare occasions need to be used from your application.
@@ -598,7 +598,7 @@ XML | This has the functionalities for reading all the XML configuration files. 
 
 # How to add Widget
 
-When a Flax application is initialized it will always have the Screen widget as the root widget.  In an application that is only one screen then widgets can be added directly to the Screen widget.  A more common application has a number of pages.  In a multi-page application it is normal to use page flows and the Page widget.  The widgets will be added to the page widget.
+When a Swanc application is initialized it will always have the Screen widget as the root widget.  In an application that is only one screen then widgets can be added directly to the Screen widget.  A more common application has a number of pages.  In a multi-page application it is normal to use page flows and the Page widget.  The widgets will be added to the page widget.
 
 There a number of different ways a widget can be added.  These include using XML configuration or using JavaScript code.  The different ways described here will be:
 
