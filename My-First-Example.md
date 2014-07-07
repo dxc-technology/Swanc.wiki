@@ -1,6 +1,6 @@
 # First Example
 
-This is the first example of a simple Flax application.  In programming tradition this will just display "Hello World!" in a **Text** widget.
+This is the first example of a simple Swanc application.  In programming tradition this will just display "Hello World!" in a **Text** widget.
 
 ### Download
 
@@ -39,7 +39,7 @@ The file structure of this example is:
     * messages
          * **messages_en.xml**
 
-*Note:* The files highlighted in bold, are the application files.  The files not highlighted in bold are part of the Flax API.  
+*Note:* The files highlighted in bold, are the application files.  The files not highlighted in bold are part of the Swanc API.  
 
 ### index.html
 
@@ -49,7 +49,7 @@ The index.html file is the main entry point into the application and it contains
 <!DOCTYPE html>
 <html>
     <head>
-        <title>Flax - First Example</title>
+        <title>Swanc - First Example</title>
         
         <meta charset="utf-8">
 
@@ -58,12 +58,12 @@ The index.html file is the main entry point into the application and it contains
         </style>
         <link rel="StyleSheet" type="text/css" href="../../css/mm.css" />
         <script src="http://code.jquery.com/jquery-1.8.2.min.js"></script>  
-        <script type="text/javascript" src="../../Flax/js/mm/mm.js"></script>
-        <script type="text/javascript" src="../../Flax/js/mm/mm_web_browser.js"></script>
+        <script type="text/javascript" src="../../Swanc/js/mm/mm.js"></script>
+        <script type="text/javascript" src="../../Swanc/js/mm/mm_web_browser.js"></script>
         <script type="text/javascript" src="js/views/mainview.js"></script>
     </head>
-    <body id='FlaxBody'>
-        <canvas id='canvasFlax' width='320px' height='480px'></canvas>
+    <body id='SwancBody'>
+        <canvas id='canvasSwanc' width='320px' height='480px'></canvas>
         
         <div id="main" style="top: 0px, left: 0px"></div>
 		
@@ -76,7 +76,7 @@ The index.html file is the main entry point into the application and it contains
 
 ### mainview.js
 
-This is the starting JavaScript file.  In this file the Flax framework is initalised, and the application is started.
+This is the starting JavaScript file.  In this file the Swanc framework is initalised, and the application is started.
 
 ```
 main = (function() {
@@ -90,7 +90,7 @@ main = (function() {
                 
                     mm.App.initMessages("config/messages/messages_en.xml", "Main", function() {
                 
-                        mm.App.initCanvasXML("canvasFlax", "config/app/common.xml", "config/app/pageflow.xml", function() {
+                        mm.App.initCanvasXML("canvasSwanc", "config/app/common.xml", "config/app/pageflow.xml", function() {
                 
                             // START THE APP
                             mm.App.start();
@@ -111,13 +111,13 @@ main = (function() {
 
 $(document).ready(function() {
 
-    // INIT FLAX AND APPLICATION
+    // INIT SWANC AND APPLICATION
     main.App.init();
 
 });
 ```
 
-The Flax framework is referenced with the "mm" package name.
+The Swanc framework is referenced with the "mm" package name.
 
 ### messages_en.xml
 
@@ -137,7 +137,7 @@ The messages_en.xml contains all the messages in English.  It is possible to har
 
 ### common.xml
 
-The common.xml contains the configuration of the widgets that will be reused throughout the application.  In this example the widget "FlaxPage" inherited from the **Page** and the widget "FlaxPageFlow" inherited from the **PageFlow** widget have been defined.  These two widgets can then be reused through out the whole application.
+The common.xml contains the configuration of the widgets that will be reused throughout the application.  In this example the widget "SwancPage" inherited from the **Page** and the widget "SwancPageFlow" inherited from the **PageFlow** widget have been defined.  These two widgets can then be reused through out the whole application.
 
 ```
 <?xml version="1.0" encoding="UTF-8"?>
@@ -146,18 +146,18 @@ The common.xml contains the configuration of the widgets that will be reused thr
         <Id>Main</Id>  
         <PreLoad>True</PreLoad>  
         <SectionWidgets>
-	    <!-- FLAX PAGE FLOW -->
+	    <!-- Swanc PAGE FLOW -->
 	    <Widget>
-	        <Id>FlaxPageFlow</Id>
+	        <Id>SwancPageFlow</Id>
 		<Class>PageFlow</Class>
 		<X>0</X>
 		<Y>0</Y>
 		<H>100%</H>
 		<W>100%</W>
 	    </Widget>
-            <!-- FLAX PAGE -->
+            <!-- Swanc PAGE -->
 	    <Widget>
-                <Id>FlaxPage</Id>
+                <Id>SwancPage</Id>
                 <Class>Page</Class>
                 <X>0</X>
 	        <Y>0</Y>
@@ -170,7 +170,7 @@ The common.xml contains the configuration of the widgets that will be reused thr
                 <FontSize>14</FontSize>
                 <AlignHoz>CENTER</AlignHoz>
                 <AlignVert>CENTER</AlignVert>
-                <Message>FLAX</Message>
+                <Message>Swanc</Message>
             </Widget>
         </SectionWidgets>
     </WidgetSection>
@@ -188,7 +188,7 @@ This example just contains one page and this is included in the pageflow.xml.
 <PageFlows>
     <PageFlow>
         <PreLoad>True</PreLoad>
-        <Class>FlaxPageFlow</Class>
+        <Class>SwancPageFlow</Class>
         <StartPage>MainPage</StartPage>
         <Widgets>
             <Widget>
@@ -209,7 +209,7 @@ This is the main page of this application.  This page will contain the "Hello Wo
 <?xml version="1.0" encoding="UTF-8"?>
 <Widget> <!-- AT THIS LEVEL MUST BE WIDGET -->
     <Id>MainPage</Id>
-    <Class>FlaxPage</Class>
+    <Class>SwancPage</Class>
     <PreLoad>True</PreLoad>  <!-- THIS PAGE IS PRELOADED WHEN PAGE FLOW PRELOADED -->
     <Widgets>
         <Widget>
@@ -227,3 +227,4 @@ This is the main page of this application.  This page will contain the "Hello Wo
     </Widgets>
 </Widget>
 ```
+
