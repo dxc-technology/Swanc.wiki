@@ -1,6 +1,6 @@
 # Introduction
 
-This is a simple example of a **Polygon** widget within a Flax application.  
+This is a simple example of a **Polygon** widget within a Swanc application.  
 
 The **Polygon** is a polyon UI widget that can have an action assigned to it.  A polygon can be have any number of sides and is defined as `{100,0;100,100;50,0}`. It is a container widget, so it can contain other widgets.  Different styles can be applied to it.  The **Polygon** widget is extremely versatile and can be used in many different ways.
 
@@ -8,7 +8,7 @@ In this example we will use a **Polygon** widget as a dialog triangle and the "y
 
 The **Polygon** will be displayed as:
 
-![](https://raw.githubusercontent.com/csc/Flax/master/training/material/images/polygon_example.png?token=6444768__eyJzY29wZSI6IlJhd0Jsb2I6Y3NjL0ZsYXgvbWFzdGVyL3RyYWluaW5nL21hdGVyaWFsL2ltYWdlcy9wb2x5Z29uX2V4YW1wbGUucG5nIiwiZXhwaXJlcyI6MTM5NzY1NTgzMX0%3D--222db0f61d492abfb798418e4864cbd10c9e044c)
+![](https://raw.githubusercontent.com/csc/Swanc/master/training/material/images/polygon_example.png?token=6444768__eyJzY29wZSI6IlJhd0Jsb2I6Y3NjL0ZsYXgvbWFzdGVyL3RyYWluaW5nL21hdGVyaWFsL2ltYWdlcy9wb2x5Z29uX2V4YW1wbGUucG5nIiwiZXhwaXJlcyI6MTM5NzY1NTgzMX0%3D--222db0f61d492abfb798418e4864cbd10c9e044c)
 
 The "Button" **Polygon** will be defined in the common.xml file so that they can be reused through out the whole application.
 
@@ -51,7 +51,7 @@ The file structure of this example is:
     * messages
          * **messages_en.xml**
 
-*Note:* The files highlighted in bold, are the application files.  The files not highlighted in bold are part of the Flax API.  
+*Note:* The files highlighted in bold, are the application files.  The files not highlighted in bold are part of the Swanc API.  
 
 ### index.html
 
@@ -61,7 +61,7 @@ The index.html file is the main entry point into the application and it contains
 <!DOCTYPE html>
 <html>
     <head>
-        <title>Flax - Simple Polygon Example</title>
+        <title>Swanc - Simple Polygon Example</title>
         
         <meta charset="utf-8">
 
@@ -70,12 +70,12 @@ The index.html file is the main entry point into the application and it contains
         </style>
         <link rel="StyleSheet" type="text/css" href="../../css/mm.css" />
         <script src="http://code.jquery.com/jquery-1.8.2.min.js"></script>  
-        <script type="text/javascript" src="../../Flax/js/mm/mm.js"></script>
-        <script type="text/javascript" src="../../Flax/js/mm/mm_web_browser.js"></script>
+        <script type="text/javascript" src="../../Swanc/js/mm/mm.js"></script>
+        <script type="text/javascript" src="../../Swanc/js/mm/mm_web_browser.js"></script>
         <script type="text/javascript" src="js/views/mainview.js"></script>
     </head>
-    <body id='FlaxBody'>
-        <canvas id='canvasFlax' width='420px' height='480px'></canvas>
+    <body id='SwancBody'>
+        <canvas id='canvasSwanc' width='420px' height='480px'></canvas>
         
         <div id="main" style="top: 0px, left: 0px"></div>
 		
@@ -88,7 +88,7 @@ The index.html file is the main entry point into the application and it contains
 
 ### mainview.js
 
-This is the starting JavaScript file.  In this file the Flax framework is initalised, and the application is started.
+This is the starting JavaScript file.  In this file the Swanc framework is initalised, and the application is started.
 
 This file also contains the action that the button will be assigned to.  A name needs to be assigned to each action, the name is used in the XML configuration for the button so that it can reference the action in the JavaScript code.  Each name must be unique for each action.
 
@@ -115,7 +115,7 @@ main = (function() {
                 
                     mm.App.initMessages("config/messages/messages_en.xml", "Main", function() {
                 
-                        mm.App.initCanvasXML("canvasFlax", "config/app/common.xml", "config/app/pageflow.xml", function() {
+                        mm.App.initCanvasXML("canvasSwanc", "config/app/common.xml", "config/app/pageflow.xml", function() {
 
                             main.App.initButtonAction();
 				
@@ -149,7 +149,7 @@ $(document).ready(function() {
 });
 ```
 
-The Flax framework is referenced with the "mm" package name.
+The Swanc framework is referenced with the "mm" package name.
 
 ### messages_en.xml
 
@@ -161,7 +161,7 @@ The messages_en.xml contains all the messages in English.  It is possible to har
     <MessageSection>
         <Id>Main</Id>
         <Messages>
-            <M id="MSG_FLAX_HEADER">Flax Fragment</M>
+            <M id="MSG_SWANC_HEADER">Swanc Fragment</M>
 	    <M id="MSG_YES">Yes</M>
 	    <M id="MSG_NO">No</M>
 	    <M id="MSG_DO_YOU_LIKE_THIS_COLOUR">Do you like this colour?</M>
@@ -172,7 +172,7 @@ The messages_en.xml contains all the messages in English.  It is possible to har
 
 ### common.xml
 
-The common.xml contains the configuration of the widgets that will be reused throughout the application.  In this example the widget "FlaxPage" inherited from the **Page** and the widget "FlaxPageFlow" inherited from the **PageFlow** widget have been defined.  These two widgets can then be reused through out the whole application.
+The common.xml contains the configuration of the widgets that will be reused throughout the application.  In this example the widget "SwancPage" inherited from the **Page** and the widget "SwancPageFlow" inherited from the **PageFlow** widget have been defined.  These two widgets can then be reused through out the whole application.
 
 In this example a new **Button** widget has been created, and it has been assigned a **Text** widget that will be displayed in the center of the widget.  The **Button** widget has an action defined for it.  The x and y positions are not defined here, they will be defined for each **Button** widget instance on the page.  This widget inherits from the **Polygon** widget.  The specific code to define the **Button** widget is:
 
@@ -213,18 +213,18 @@ The whole common.xml file:
         <Id>Main</Id>  
         <PreLoad>True</PreLoad>  
         <SectionWidgets>
-	    <!-- FLAX PAGE FLOW -->
+	    <!-- SWANC PAGE FLOW -->
 	    <Widget>
-	        <Id>FlaxPageFlow</Id>
+	        <Id>SwancPageFlow</Id>
 		<Class>PageFlow</Class>
 		<X>0</X>
 		<Y>0</Y>
 		<H>100%</H>
 		<W>100%</W>
 	    </Widget>
-            <!-- FLAX PAGE -->
+            <!-- SWANC PAGE -->
 	    <Widget>
-                <Id>FlaxPage</Id>
+                <Id>SwancPage</Id>
                 <Class>Page</Class>
                 <X>0</X>
 	        <Y>0</Y>
@@ -276,7 +276,7 @@ This example just contains one page and this is included in the pageflow.xml.
 <PageFlows>
     <PageFlow>
         <PreLoad>True</PreLoad>
-        <Class>FlaxPageFlow</Class>
+        <Class>SwancPageFlow</Class>
         <StartPage>MainPage</StartPage>
         <Widgets>
             <Widget>
@@ -297,7 +297,7 @@ This is the main page of this application.  This page uses the **Button** widget
 <?xml version="1.0" encoding="UTF-8"?>
 <Widget> <!-- AT THIS LEVEL MUST BE WIDGET -->
     <Id>MainPage</Id>
-    <Class>FlaxPage</Class>
+    <Class>SwancPage</Class>
     <PreLoad>True</PreLoad>  <!-- THIS PAGE IS PRELOADED WHEN PAGE FLOW PRELOADED -->
     <Widgets>
         <!-- CIRCLE BEING USED AS A DIALOG -->
