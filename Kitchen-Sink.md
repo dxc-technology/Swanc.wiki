@@ -1,6 +1,6 @@
 # Introduction
 
-A kitchen sink application is being developed as part of Flax.  This highlights different parts of Flax with all the possible widgets and features shown.
+A kitchen sink application is being developed as part of Swanc.  This highlights different parts of Swanc with all the possible widgets and features shown.
 
 **The kitchen sink is still under development and does not currently show all the features.  This will be improved in time**
 
@@ -16,4 +16,4 @@ Just open the index.html file in an internet browser such as Safari, FireFox or 
 
 ### Code
 
-All the code is provided and should be self explanatory.  Study the code to see how to implement certain features within Flax.
+All the code is provided and should be self explanatory.  Study the code to see how to implement certain features within Swanc.
