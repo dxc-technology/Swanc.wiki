@@ -4,7 +4,7 @@ This is a simple example of a standard button within a Swanc application.  In th
 
 The button will be displayed as:
 
-![](https://github.com/csc/Swanc/blob/master/training/material/images/simplebutton.png)
+![](https://raw.githubusercontent.com/csc/Swanc/master/training/material/images/simplebutton.png?token=6444768__eyJzY29wZSI6IlJhd0Jsb2I6Y3NjL1N3YW5jL21hc3Rlci90cmFpbmluZy9tYXRlcmlhbC9pbWFnZXMvc2ltcGxlYnV0dG9uLnBuZyIsImV4cGlyZXMiOjE0MDUzMjIzNjR9--c15995e18bfe87470db5e12812a7d1ab5cf140ee)
 
 Swanc does not contain a **Button** widget.  Instead of using a **Button** widget it is possible to use the **Fragment** widget.
 
