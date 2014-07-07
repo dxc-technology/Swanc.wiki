@@ -1,12 +1,12 @@
 # Introduction
 
-This is a simple example of a standard image button within a Flax application.  In this example a image button is shown to the page, the user can press the button and a simple action is performed.  The action just performs a simple alert to the screen.
+This is a simple example of a standard image button within a Swanc application.  In this example a image button is shown to the page, the user can press the button and a simple action is performed.  The action just performs a simple alert to the screen.
 
 The image button will be displayed as:
 
 ![](https://raw.githubusercontent.com/csc/Swanc/master/training/material/images/simpleimagebuttonexample.png?token=6444768__eyJzY29wZSI6IlJhd0Jsb2I6Y3NjL0ZsYXgvbWFzdGVyL3RyYWluaW5nL21hdGVyaWFsL2ltYWdlcy9zaW1wbGVpbWFnZWJ1dHRvbmV4YW1wbGUucG5nIiwiZXhwaXJlcyI6MTM5NzY1NTc3NX0%3D--23432fdec57eab2d588c1f4b87d38e549cd2b376)
 
-Flax does not contain a **Image Button** widget.  Instead of using a **Image Button** widget it is possible to use the **Image** widget.
+Swanc does not contain a **Image Button** widget.  Instead of using a **Image Button** widget it is possible to use the **Image** widget.
 
 The **Image** is a image UI widget that can have an action assigned to it.  An image can be a png, jpg or gif file.
 
@@ -49,7 +49,7 @@ The file structure of this example is:
 * images
     * **cloud.png**
 
-*Note:* The files highlighted in bold, are the application files.  The files not highlighted in bold are part of the Flax API.  
+*Note:* The files highlighted in bold, are the application files.  The files not highlighted in bold are part of the Swanc API.  
 
 ### index.html
 
@@ -59,7 +59,7 @@ The index.html file is the main entry point into the application and it contains
 <!DOCTYPE html>
 <html>
     <head>
-        <title>Flax - Simple Image Button Example</title>
+        <title>Swanc - Simple Image Button Example</title>
         
         <meta charset="utf-8">
 
@@ -68,12 +68,12 @@ The index.html file is the main entry point into the application and it contains
         </style>
         <link rel="StyleSheet" type="text/css" href="../../css/mm.css" />
         <script src="http://code.jquery.com/jquery-1.8.2.min.js"></script>  
-        <script type="text/javascript" src="../../Flax/js/mm/mm.js"></script>
-        <script type="text/javascript" src="../../Flax/js/mm/mm_web_browser.js"></script>
+        <script type="text/javascript" src="../../Swanc/js/mm/mm.js"></script>
+        <script type="text/javascript" src="../../Swanc/js/mm/mm_web_browser.js"></script>
         <script type="text/javascript" src="js/views/mainview.js"></script>
     </head>
-    <body id='FlaxBody'>
-        <canvas id='canvasFlax' width='320px' height='480px'></canvas>
+    <body id='SwancBody'>
+        <canvas id='canvasSwanc' width='320px' height='480px'></canvas>
         
         <div id="main" style="top: 0px, left: 0px"></div>
 		
@@ -86,7 +86,7 @@ The index.html file is the main entry point into the application and it contains
 
 ### mainview.js
 
-This is the starting JavaScript file.  In this file the Flax framework is initalised, and the application is started.
+This is the starting JavaScript file.  In this file the Swanc framework is initalised, and the application is started.
 
 This file also contains the action that the image button will be assigned to.  A name needs to be assigned to each action, the name is used in the XML configuration for the button so that it can reference the action in the JavaScript code.  Each name must be unique for each action.
 
@@ -115,7 +115,7 @@ main = (function() {
                 
                     mm.App.initMessages("config/messages/messages_en.xml", "Main", function() {
                 
-                        mm.App.initCanvasXML("canvasFlax", "config/app/common.xml", "config/app/pageflow.xml", function() {
+                        mm.App.initCanvasXML("canvasSwanc", "config/app/common.xml", "config/app/pageflow.xml", function() {
                 
 							main.App.initPressMeButtonAction();
 				
@@ -149,7 +149,7 @@ $(document).ready(function() {
 });
 ```
 
-The Flax framework is referenced with the "mm" package name.
+The Swanc framework is referenced with the "mm" package name.
 
 ### messages_en.xml
 
@@ -170,7 +170,7 @@ The messages_en.xml contains all the messages in English.  It is possible to har
 
 ### common.xml
 
-The common.xml contains the configuration of the widgets that will be reused throughout the application.  In this example the widget "FlaxPage" inherited from the **Page** and the widget "FlaxPageFlow" inherited from the **PageFlow** widget have been defined.  These two widgets can then be reused through out the whole application.
+The common.xml contains the configuration of the widgets that will be reused throughout the application.  In this example the widget "SwancPage" inherited from the **Page** and the widget "SwancPageFlow" inherited from the **PageFlow** widget have been defined.  These two widgets can then be reused through out the whole application.
 
 ```
 <?xml version="1.0" encoding="UTF-8"?>
@@ -179,18 +179,18 @@ The common.xml contains the configuration of the widgets that will be reused thr
         <Id>Main</Id>  
         <PreLoad>True</PreLoad>  
         <SectionWidgets>
-	    <!-- FLAX PAGE FLOW -->
+	    <!-- SWANC PAGE FLOW -->
 	    <Widget>
-	        <Id>FlaxPageFlow</Id>
+	        <Id>SwancPageFlow</Id>
 		<Class>PageFlow</Class>
 		<X>0</X>
 		<Y>0</Y>
 		<H>100%</H>
 		<W>100%</W>
 	    </Widget>
-            <!-- FLAX PAGE -->
+            <!-- SWANC PAGE -->
 	    <Widget>
-                <Id>FlaxPage</Id>
+                <Id>SwancPage</Id>
                 <Class>Page</Class>
                 <X>0</X>
 	        <Y>0</Y>
@@ -203,7 +203,7 @@ The common.xml contains the configuration of the widgets that will be reused thr
                 <FontSize>14</FontSize>
                 <AlignHoz>CENTER</AlignHoz>
                 <AlignVert>CENTER</AlignVert>
-                <Message>FLAX</Message>
+                <Message>SWANC</Message>
             </Widget>
         </SectionWidgets>
     </WidgetSection>
@@ -221,7 +221,7 @@ This example just contains one page and this is included in the pageflow.xml.
 <PageFlows>
     <PageFlow>
         <PreLoad>True</PreLoad>
-        <Class>FlaxPageFlow</Class>
+        <Class>SwancPageFlow</Class>
         <StartPage>MainPage</StartPage>
         <Widgets>
             <Widget>
@@ -242,7 +242,7 @@ This is the main page of this application.  This page will contain the **Image**
 <?xml version="1.0" encoding="UTF-8"?>
 <Widget> <!-- AT THIS LEVEL MUST BE WIDGET -->
     <Id>MainPage</Id>
-    <Class>FlaxPage</Class>
+    <Class>SwancPage</Class>
     <PreLoad>True</PreLoad>  <!-- THIS PAGE IS PRELOADED WHEN PAGE FLOW PRELOADED -->
     <Widgets>
 	 <Widget>
