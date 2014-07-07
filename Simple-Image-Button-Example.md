@@ -4,7 +4,7 @@ This is a simple example of a standard image button within a Flax application.  
 
 The image button will be displayed as:
 
-![](https://raw.githubusercontent.com/csc/Flax/master/training/material/images/simpleimagebuttonexample.png?token=6444768__eyJzY29wZSI6IlJhd0Jsb2I6Y3NjL0ZsYXgvbWFzdGVyL3RyYWluaW5nL21hdGVyaWFsL2ltYWdlcy9zaW1wbGVpbWFnZWJ1dHRvbmV4YW1wbGUucG5nIiwiZXhwaXJlcyI6MTM5NzY1NTc3NX0%3D--23432fdec57eab2d588c1f4b87d38e549cd2b376)
+![](https://raw.githubusercontent.com/csc/Swanc/master/training/material/images/simpleimagebuttonexample.png?token=6444768__eyJzY29wZSI6IlJhd0Jsb2I6Y3NjL0ZsYXgvbWFzdGVyL3RyYWluaW5nL21hdGVyaWFsL2ltYWdlcy9zaW1wbGVpbWFnZWJ1dHRvbmV4YW1wbGUucG5nIiwiZXhwaXJlcyI6MTM5NzY1NTc3NX0%3D--23432fdec57eab2d588c1f4b87d38e549cd2b376)
 
 Flax does not contain a **Image Button** widget.  Instead of using a **Image Button** widget it is possible to use the **Image** widget.
 
