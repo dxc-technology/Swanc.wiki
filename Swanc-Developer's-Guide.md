@@ -146,7 +146,7 @@ Note: A currently moving widget has the highest priority and is always drawn on 
 
 So let us imagine that we want to draw three rectangles on top of each other, as shown.
 
-![](https://raw.githubusercontent.com/csc/Swanc/master/training/material/images/layers.png?token=6444768__eyJzY29wZSI6IlJhd0Jsb2I6Y3NjL0ZsYXgvbWFzdGVyL3RyYWluaW5nL21hdGVyaWFsL2ltYWdlcy9sYXllcnMucG5nIiwiZXhwaXJlcyI6MTM5NzY1NTEyN30%3D--4aa316453b89c4a8940f708c348e204486a28b55)
+![](https://github.com/csc/Swanc/blob/master/training/material/images/layers.png)
 
 The pink rectangle was assigned the **l** = 1, the yellow **l** = 2 and the blue **l** = 3.  The higher layers are drawn on top of the lower layers.
 
