@@ -786,9 +786,13 @@ MainPage.xml
 ```
 
 The function will obtain the widget class from the common.xml file using the following line of code:
-```var widgetClass = mm.App.getWidgetClass("HelloWorldText");```
+```
+var widgetClass = mm.App.getWidgetClass("HelloWorldText");
+```
 This widgetClass can then be used to instantiate a new text widget using this line of code:
-```var textWidget = mm.App.addWidgetX("helloWorldText", widgetClass);```
+```
+var textWidget = mm.App.addWidgetX("helloWorldText", widgetClass);
+```
 
 The widget is then added to the page as in the previous example.  The full code for this JavaScript function is:
 
