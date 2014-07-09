@@ -703,6 +703,43 @@ MainPage.xml
 
 ### Add a widget to the page using JavaScript.
 
+Pages have a number of stages and functions for each of those stages can be defined in JavaScript code.  To add the hello world text to the page using JavaScript, a good example would be to do it in the page initialisation.  The function that is called when the page is initialised can be set within the MainPage.xml file as shown:
+
+MainPage.xml
+```
+<?xml version="1.0" encoding="UTF-8"?>
+<Widget> <!-- AT THIS LEVEL MUST BE WIDGET -->
+    <Id>MainPage</Id>
+    <Class>SwancPage</Class>
+    <PreLoad>True</PreLoad>  <!-- THIS PAGE IS PRELOADED WHEN PAGE FLOW PRELOADED -->
+    <Widgets>
+    </Widgets>
+    <Stages>
+        <Init>INIT_PAGE</Init>
+    </Stages>
+</Widget>
+```
+
+Within the JavaScript file, in this example it will be called mainpage.js it is necessary to add the function "INIT_PAGE" that has been specified in the MainPage.xml file above.  This function will be called when the page is first initialised.  Within this function it is then possible to add a Text widget in code as shown:
+
+```
+// ADD INIT PAGE FUNCTION
+mm.App.addFunction("INIT_PAGE", function(pageIn) {
+                        
+    // CREATE THE STYLE FOR THE TEXT WIDGET
+    var style = new mm.WidgetStyle();
+    style.colour = "#000000";
+                        	
+    // CREATE THE TEXT WIDGET WITH THE TEXT "Hello World!";
+    var textWidget = mm.Texts.add("helloWorldText", null, "20", "20", 10, "Hello World!", style, "Arial", 14);
+                        		
+    // ADD THE TEXT WIDGET TO THE PAGE
+    mm.App.add(pageIn, textWidget); 
+});
+```
+
+The code is quite self explanatory, more information on each widget and the attributes that it contains will be detailed later in this document.
+
 
 ### Add a widget to the page using JavaScript reusing the widget defined in the common XML file.
 
