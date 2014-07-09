@@ -8,7 +8,7 @@ To develop with Swanc it is necessary to have some understanding of the followin
 
 # Introduction
 
-Swanc was developed by Marcus Mascord of CSC (mmascord2@csc.com).  
+Swanc was developed by Marcus Mascord of CSC (mmascord@hotmail.com).  
 
 Swanc is to be used with the HTML5 canvas tag.  Swanc is a HTML5 canvas framework and the main part of the framework is contained within a single JavaScript file called "mm.js".
 
