@@ -710,8 +710,7 @@ MainPage.xml
 <?xml version="1.0" encoding="UTF-8"?>
 <Widget> <!-- AT THIS LEVEL MUST BE WIDGET -->
     <Id>MainPage</Id>
-    <Class>SwancPage</Class>
-    <PreLoad>True</PreLoad>  <!-- THIS PAGE IS PRELOADED WHEN PAGE FLOW PRELOADED -->
+    <Class>Page</Class>
     <Widgets>
     </Widgets>
     <Stages>
