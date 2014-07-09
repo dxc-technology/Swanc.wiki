@@ -634,7 +634,7 @@ MainPage.xml
     </Widgets>
 </Widget>
 ```
-Add a widget to the page in XML reusing the widget defined in the common XML file.
+### Add a widget to the page in XML reusing the widget defined in the common XML file.
 
 In the common.xml define the text widget “Hello World!” as in the previous example however it must be given an ID value as shown:
 
@@ -673,13 +673,38 @@ MainPage.xml
     <Class>Page</Class>
     <Widgets>
         <Widget>
-            <Class>HelloWorldText </Class>
+            <Class>HelloWorldText</Class>
        	</Widget>
     </Widgets>
 </Widget>
 ```
 
-The text widget has been defined in the common.xml file.  The widget has been placed on to the MainPage.xml file using the “Class” attribute.  The “Class” attribute value
+The text widget has been defined in the common.xml file.  The widget has been placed on to the MainPage.xml file using the “Class” attribute.  The “Class” attribute value is set to "HelloWorldText" this refers to the "Id" attribute that was specified in the common.xml file.  In this example the "HelloWorldText" as defined in the common.xml file, can be reused across any part of the application.
+
+The widget in the MainPage.xml inherits the properties of the class "HelloWorldText" defined in the common.xml file.  It is possible to override any of those properties.  For example the "FontSize" is set to "14", this can be changed to "20" in the MainPage.xml as shown:
+
+MainPage.xml
+```
+<?xml version="1.0" encoding="UTF-8"?>
+<Widget> 
+    <Id>MainPage</Id>
+    <Class>Page</Class>
+    <Widgets>
+        <Widget>
+            <Class>HelloWorldText</Class>
+            <FontSize>20</FontSize>
+       	</Widget>
+    </Widgets>
+</Widget>
+```
+
+
+
+
+### Add a widget to the page using JavaScript.
+
+
+### Add a widget to the page using JavaScript reusing the widget defined in the common XML file.
 
 # TODO 4 ways on how to add a widget
 
