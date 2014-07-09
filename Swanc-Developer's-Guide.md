@@ -639,7 +639,6 @@ MainPage.xml
 In the common.xml define the text widget “Hello World!” as in the previous example however it must be given an ID value as shown:
 
 Common.xml
-
 ```
 <?xml version="1.0" encoding="UTF-8"?>
 <CommonWidgets>
@@ -742,7 +741,73 @@ The code is quite self explanatory, more information on each widget and the attr
 
 ### Add a widget to the page using JavaScript reusing the widget defined in the common XML file.
 
-# TODO 4 ways on how to add a widget
+In this example the "HelloWorldText" widget will be reused within JavaScript to create the text widget.  It is necessary to have the common.xml file as in the previous examples as shown:
+
+Common.xml
+```
+<?xml version="1.0" encoding="UTF-8"?>
+<CommonWidgets>
+    <WidgetSection>
+        <Id>Main</Id>  
+        <PreLoad>True</PreLoad>         
+ 	<SectionWidgets>
+            <Widget>
+                <Id>HelloWorldText</Id>
+                <Class>Text</Class>  
+                <L>1</L>
+                <Style>
+                    <Colour>#000000</Colour>  
+                </Style>
+                <Font>Arial</Font>
+                <FontSize>14</FontSize>
+                <AlignHoz>CENTER</AlignHoz>
+                <AlignVert>CENTER</AlignVert>
+                <Text>Hello World!</Text>
+            </Widget>
+        </SectionWidgets>
+    </WidgetSection>
+</CommonWidgets>
+```
+
+The MainPage.xml will contain the "INIT_PAGE" function as its initialisation code as in the previous example.  This will call the "INIT_PAGE" function within the JavaScript file mainpage.js as shown:
+
+MainPage.xml
+```
+<?xml version="1.0" encoding="UTF-8"?>
+<Widget> <!-- AT THIS LEVEL MUST BE WIDGET -->
+    <Id>MainPage</Id>
+    <Class>Page</Class>
+    <Widgets>
+    </Widgets>
+    <Stages>
+        <Init>INIT_PAGE</Init>
+    </Stages>
+</Widget>
+```
+
+The function will obtain the widget class from the common.xml file using the following line of code:
+```var widgetClass = mm.App.getWidgetClass("HelloWorldText");```
+This widgetClass can then be used to instantiate a new text widget using this line of code:
+```var textWidget = mm.App.addWidgetX("helloWorldText", widgetClass);```
+
+The widget is then added to the page as in the previous example.  The full code for this JavaScript function is:
+
+```
+// ADD INIT PAGE FUNCTION
+mm.App.addFunction("INIT_PAGE", function(pageIn) {
+                        
+    // GET THE WIDGET CLASS
+    var widgetClass = mm.App.getWidgetClass("HelloWorldText");
+                        		
+    // CONVERT THE WIDGET CLASS INTO TEXT WIDGET
+    var textWidget = mm.App.addWidgetX("helloWorldText", widgetClass);
+                        		
+    // ADD THE TEXT WIDGET TO THE PAGE
+    mm.App.add(pageIn, textWidget); 
+}); 
+```
+
+The same lines of code can be used to add any type of widget.
 
 # TODO Separate about styles / gradients / lines etc.
 
