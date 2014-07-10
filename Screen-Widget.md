@@ -2,7 +2,7 @@ The Screen is the root UI widget and contains information about the screen.  All
         
 To obtain the Screen widget in JavaScript use the function:
         
-        ```var screen = mm.App.getScreen();```
+        var screen = mm.App.getScreen();
         
 The screen widget is automatically created when the framework is initialised.
 
