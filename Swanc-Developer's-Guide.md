@@ -829,8 +829,7 @@ roundedAngle | Integer | This is only used if "rounded" is set to true.  This is
 transparency | Integer | This is how transparent the widget is.  The transparency range is from 0 to 255.  The value of -1 means that there is no transparency so the widget is solid.  The default value is -1.
 gradient | Gradient | This is the gradient colour of the widget. This will override the colour attribute.  
 
-An example of a Style within the XML file is:
-
+An example of a Style within XML is:
 ```
 <Style>
     <Colour>#99CCFF</Colour>
@@ -842,7 +841,6 @@ An example of a Style within the XML file is:
 ```
 
 The same example in JavaScript code would be:
-
 ```
 var style = new mm.WidgetStyle();
 style.colour = "#99CCFF";
@@ -851,6 +849,47 @@ style.borderColour = "#000000";
 style.rounded = true;
 style.transparency = 100;
 ```
-The Gradient has the following widgets. 
+
+A Fragment widget using this Style will be displayed as:
+
+![](https://raw.githubusercontent.com/csc/Swanc/master/training/material/images/style_fragment_example.png?token=6444768__eyJzY29wZSI6IlJhd0Jsb2I6Y3NjL1N3YW5jL21hc3Rlci90cmFpbmluZy9tYXRlcmlhbC9pbWFnZXMvc3R5bGVfZnJhZ21lbnRfZXhhbXBsZS5wbmciLCJleHBpcmVzIjoxNDA1NTkxOTE5fQ%3D%3D--c46f4f17ad8b89f5ef163136eae26b9c2f4f06ad)
+
+The same example in JavaScript code would be:
+
+The Gradient Tag has the following attributes:
+
+Attribute | Type | Description
+ --- | --- | ---
+startX | Integer | This is the x pixel position of the start of the gradient within the widget.
+startY | Integer | This is the y pixel position of the start of the gradient within the widget.
+endX | Integer | This is the x pixel position of the end of the gradient within the widget.
+endY | Integer | This is the y pixel position of the end of the gradient within the widget.
+colours | Array of GradientColour | These are the colours used by the gradient.
+
+The GradienColour Tag has the following attributes:
+
+Attribute | Type | Description
+ --- | --- | ---
+pos | Integer | Position of the colour within the array.
+colour | String | Colour to be used, this is a hex colour i.e black = "#000000"
+
+An example of a style using gradients in XML is:
+
+```
+<Style>
+    <Colour>#000000</Colour>
+    <Transparency>100</Transparency>
+    <Gradient>
+        <Colours>
+            <Colour pos="0">#DF01D7</Colour>
+            <Colour pos="1">#F7FE2E</Colour>
+        </Colours>
+        <StartX>2</StartX>
+        <StartY>2</StartY>
+        <EndX>200</EndX>
+        <EndY>200</EndY>
+    </Gradient>
+</Style>
+```
 
 ### THIS DOCUMENT IS NOT FINISHED AND IS BEING UPDATED
