@@ -813,6 +813,7 @@ mm.App.addFunction("INIT_PAGE", function(pageIn) {
 
 The same lines of code can be used to add any type of widget.
 
-# TODO Separate about styles / gradients / lines etc.
+# Style
 
+Most widgets use the Style tag.  Not all of the Style attributes are used within all widgets.  The Style is responsible for the colour of that widget, its border etc.
 # THIS DOCUMENT IS NOT FINISHED AND IS BEING UPDATED
