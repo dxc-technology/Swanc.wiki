@@ -840,7 +840,7 @@ An example of a Style within XML is:
 </Style>
 ```
 
-The same example in JavaScript code would be:
+The same example in JavaScript is:
 ```
 var style = new mm.WidgetStyle();
 style.colour = "#99CCFF";
@@ -850,11 +850,9 @@ style.rounded = true;
 style.transparency = 100;
 ```
 
-A Fragment widget using this Style will be displayed as:
+A Fragment widget using this Style is displayed as:
 
 ![](https://raw.githubusercontent.com/csc/Swanc/master/training/material/images/style_fragment_example.png?token=6444768__eyJzY29wZSI6IlJhd0Jsb2I6Y3NjL1N3YW5jL21hc3Rlci90cmFpbmluZy9tYXRlcmlhbC9pbWFnZXMvc3R5bGVfZnJhZ21lbnRfZXhhbXBsZS5wbmciLCJleHBpcmVzIjoxNDA1NTkxOTE5fQ%3D%3D--c46f4f17ad8b89f5ef163136eae26b9c2f4f06ad)
-
-The same example in JavaScript code would be:
 
 The Gradient Tag has the following attributes:
 
