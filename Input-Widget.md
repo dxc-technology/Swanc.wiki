@@ -9,3 +9,4 @@ text | [Text Widget](https://github.com/csc/Swanc/wiki/Text-Widget) | This point
 multiline | Boolean | If this is set to true the text is multiline input, otherwise it is single line input.  The default is single line input.
 numberCharacterLimit | Integer | If null, no limit exists.  Maximum number of characters that are allowed in the input.
 action | Function | Function that is called when the user taps enter.  The signature for this function is `function(Input Widget, Text Value Entered)`
+scrollLeftRight | Boolean | If this is set to true it is possible for the user to scroll the text left and right.  The default is false.
