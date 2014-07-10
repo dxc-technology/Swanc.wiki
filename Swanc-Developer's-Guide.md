@@ -96,7 +96,7 @@ This version of Swanc contains the following widgets:
 * [Image](https://github.com/csc/Swanc/wiki/Image-Widget)
 	
 ### Container Widgets:
-* Screen
+* [Screen](https://github.com/csc/Swanc/wiki/Screen-Widget)
 * List
 * Fragment
 * Circle
