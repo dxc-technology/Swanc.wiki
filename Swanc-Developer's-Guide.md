@@ -91,7 +91,7 @@ A **container widget** is exactly the same as a **normal widget** the only diffe
 This version of Swanc contains the following widgets:
 
 ### Normal Widget:
-* Text
+* [Text](https://github.com/csc/Swanc/wiki/Text-Widget)
 * Input
 * Image
 	
