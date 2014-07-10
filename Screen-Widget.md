@@ -11,5 +11,7 @@ The attributes for the text widget are the following:
 Attributes | Type | Description
  --- | --- | ---
 m | [Widget](https://github.com/csc/Swanc/wiki/Main-Widget-Class) | The main widget class.
-originalWidth | Integer |This is the size of the screen the application was initialy developed for.  If this is not set to null, all the other widgets will scale to this 100%.
-s | [WidgetStyle](https://github.com/csc/Swanc/wiki/Widget-Style) | The style of the widget.
+originalWidth | Integer | This is the size of the screen the application was initially developed for.  If this is not set to null, all the other widgets will scale to this width.
+originalHeight | Integer | This is the size of the screen the application was initially developed for.  If this is not set to null, all the other widgets will scale to this height.
+scaleX | Float | The scale currently being used for x.  Only if originalWidth != null.
+scaleY | Float | The scale currently being used for y.  Only if originalHeight != null.
