@@ -816,4 +816,41 @@ The same lines of code can be used to add any type of widget.
 # Style
 
 Most widgets use the Style tag.  Not all of the Style attributes are used within all widgets.  The Style is responsible for the colour of that widget, its border etc.
-# THIS DOCUMENT IS NOT FINISHED AND IS BEING UPDATED
+
+The attributes available in the Style tag are the following:
+
+Attribute | Type | Description
+ --- | --- | ---
+Colour | String | This is the colour of the widget.  The colour should be the hex value i.e white = "#FFFFFF"
+borderW | Integer | This is the border width in pixels.  For a border width of 1px this will be equal to 1.
+borderColour | String | This is the colour of the border.  The could should be the hex value i.e black ="#000000"
+rounded | Boolean | This is set to true if the widget has rounded corners.  If this is set to false the widget will have square corners.
+roundedAngle | Integer | This is only used if "rounded" is set to true.  This is the value of corner angle, by default this is set to 5.
+transparency | Integer | This is how transparent the widget is.  The transparency range is from 0 to 255.  The value of -1 means that there is no transparency so the widget is solid.  The default value is -1.
+gradient | Gradient | This is the gradient colour of the widget. This will override the colour attribute.  
+
+An example of a Style within the XML file is:
+
+```
+<Style>
+    <Colour>#99CCFF</Colour>
+    <BorderW>1</BorderW>
+    <BorderColour>#000000</BorderColour>
+    <Rounded>True</Rounded>
+    <Transparency>100</Transparency>
+</Style>
+```
+
+The same example in JavaScript code would be:
+
+```
+var style = new mm.WidgetStyle();
+style.colour = "#99CCFF";
+style.borderW = 1;
+style.borderColour = "#000000";
+style.rounded = true;
+style.transparency = 100;
+```
+The Gradient has the following widgets. 
+
+### THIS DOCUMENT IS NOT FINISHED AND IS BEING UPDATED
