@@ -92,7 +92,7 @@ This version of Swanc contains the following widgets:
 
 ### Normal Widget:
 * [Text](https://github.com/csc/Swanc/wiki/Text-Widget)
-* Input
+* [Input](https://github.com/csc/Swanc/wiki/Input-Widget)
 * Image
 	
 ### Container Widgets:
