@@ -4,7 +4,7 @@ The attributes for the text widget are the following:
 
 Attributes | Type | Description
  --- | --- | ---
-m | Widget | The main widget class.
+m | [Widget](https://github.com/csc/Swanc/wiki/Main-Widget-Class) | The main widget class.
 text | String | The actual text to be displayed.
 s | [WidgetStyle](https://github.com/csc/Swanc/wiki/Widget-Style) | The style of the widget.
 font | String | This is the font type face like "Arial".  Depending on the OS, this may be ignored and the best fit may be found.
