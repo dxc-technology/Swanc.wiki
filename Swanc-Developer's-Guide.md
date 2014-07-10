@@ -892,4 +892,32 @@ An example of a style using gradients in XML is:
 </Style>
 ```
 
+The same example in JavaScript is:
+```
+// INSTANTIATE STYLE
+var style = new mm.WidgetStyle();
+style.colour = "#000000";
+style.transparency = 100;
+// INSTANTIATE GRADIENT
+style.gradient = new mm.Gradient();
+style.gradient.startX = 2;
+style.gradient.startY = 2;
+style.gradient.endX = 200;
+style.gradient.endY = 200;
+// BUILD THE COLOURS
+style.gradient.colours = new Array();
+var colour1 = new mm.GradientColour();
+colour1.pos = 0;
+colour1.colour = "#DF01D7";
+style.gradient.colours.push(colour1);
+var colour2 = new mm.GradientColour();
+colour2.pos = 1;
+colour2.colour = "#F7FE2E";
+style.gradient.colours.push(colour2);
+```
+
+This example used on a Fragment is displayed as:
+
+![](https://raw.githubusercontent.com/csc/Swanc/master/training/material/images/style_gradient.png?token=6444768__eyJzY29wZSI6IlJhd0Jsb2I6Y3NjL1N3YW5jL21hc3Rlci90cmFpbmluZy9tYXRlcmlhbC9pbWFnZXMvc3R5bGVfZ3JhZGllbnQucG5nIiwiZXhwaXJlcyI6MTQwNTU5MzgyNH0%3D--bac9ca0375d515759d91d346c5d23fc914a1181f)
+
 ### THIS DOCUMENT IS NOT FINISHED AND IS BEING UPDATED
