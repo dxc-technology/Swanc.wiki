@@ -43,3 +43,7 @@ However if you just want to jump into coding examples, please look at:
 A kitchen sink has been developed with some of the Swanc features, please look at:
 
 * [Kitchen Sink](https://github.com/csc/Swanc/wiki/Kitchen-Sink)
+
+# Enhancements
+
+Swanc is a new and vibrant project, new features and enhancements can always improve it.  A list of todo features and enhancements can be found in this [Laundry List](https://github.com/csc/Swanc/wiki/Laundry-List).
