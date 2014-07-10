@@ -8,3 +8,4 @@ m | [Widget](https://github.com/csc/Swanc/wiki/Main-Widget-Class) | The main Wid
 text | [Text Widget](https://github.com/csc/Swanc/wiki/Text-Widget) | This points to the Text widget this is where the font, fontsize etc for this input widget is defined.
 multiline | Boolean | If this is set to true the text is multiline input, otherwise it is single line input.  The default is single line input.
 numberCharacterLimit | Integer | If null, no limit exists.  Maximum number of characters that are allowed in the input.
+action | Function | Function that is called when the user taps enter.  The signature for this function is `function(Input Widget, Text Value Entered)`
