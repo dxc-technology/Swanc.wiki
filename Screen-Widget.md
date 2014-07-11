@@ -1,11 +1,19 @@
-The Screen is the root UI widget and contains information about the screen.  All applications only have one Screen widget.  It is the top parent for all the other widgets.
+The Screen widget needs specific explanation. The HTML5 tag has been specified as:
+
+`<canvas id="canvasName" width="320px" height="480px"></canvas>`
+
+The page will have a rectangular canvas with the width of 320, and the height of 480. When initialising Swanc it is necessary to pass in the id of the canvas to be used, in this case “canvasName”.
+
+Swanc will automatically create the Screen widget on initialisation. This is the representation of the canvas, within Swanc.
+
+Every widget we add will be added to the Screen widget. For that reason the Screen widget is a container widget because it contains other widgets.
+
+The Screen widget can therefore be considered as the root widget to which all other widgets belong. It has the exact same width and height that has been specified in the HTML5 canvas tag.
         
 To obtain the Screen widget in JavaScript use the function:
         
-        var screen = mm.App.getScreen();
+        `var screen = mm.App.getScreen();`
         
-The screen widget is automatically created when the framework is initialised.
-
 The attributes for the text widget are the following:
 
 Attributes | Type | Description
