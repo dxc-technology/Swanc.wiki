@@ -1,0 +1,13 @@
+The Polygon widget is almost the same as a [Fragment widget](https://github.com/csc/Swanc/wiki/Fragment-Widget), except that it draws a polygon instead of a rectangle.
+
+The attributes for the Polygon widget are:
+
+Attribute | Type | Description
+ --- | --- | ---
+m | [Widget](https://github.com/csc/Swanc/wiki/Main-Widget-Class) | The main Widget Class.
+s | [WidgetStyle](https://github.com/csc/Swanc/wiki/Widget-Style) | The style of the widget.
+polygonString | String |  This contains the co-ordinates of the polygon format example: "{10,10};{100,10},{100,100},{10,100}".
+clickAction | Function | This is a function that is called when a user taps on the fragment.  The function signature is `function(Polygon Widget, x position of user tap, y position of user tap)`
+selectWidget | Widget | If this widget is not null, it allows the polygon to be selected instead on selecting the whole polygon.  When this is selected, this widget is not returned but the polygon.
+xLow | Integer | Specifies the polygon start x value.  The default is 0.
+yLow | Integer | Specifies the polygon start y value.  The default is 0.
