@@ -32,7 +32,7 @@ This is an example of the Text Widget written in XML:
 </Widget>
 ```
 
-In this example the <Text> tag has been used.  The text has been hardcoded.  Instead of hardcoding the text it is possible to set up a messages file for each language.  Here is an example of an English message file called "messages_en.xml":
+In this example the `<Text>` tag has been used.  The text has been hardcoded.  Instead of hardcoding the text it is possible to set up a messages file for each language.  Here is an example of an English message file called "messages_en.xml":
 ```
 <?xml version="1.0" encoding="UTF-8"?>
 <Message>
@@ -45,7 +45,7 @@ In this example the <Text> tag has been used.  The text has been hardcoded.  Ins
 </Message>
 ```
 
-Now instead of using the <Text> tag in the XML file, use the <Message> tag and it will be retrieved from the correct messages file.  An example is:
+Now instead of using the `<Text>` tag in the XML file, use the `<Message>` tag and it will be retrieved from the correct messages file.  An example is:
 
 ```
 <Widget>
