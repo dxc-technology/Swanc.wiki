@@ -19,3 +19,4 @@ newOffset | Integer | Stores the offset in pixels of the list.
 numberOfPixelsMovedToDraw | Integer | Specifies how many pixels need to be move for the list to be redrawn.  Can improve performance on low end devices, the higher the number is set.  The default value is 1.  When == 1, 1 pixel move == 1 redraw.  When 2 only every 2 pixel moves == redraw.
 pixelsMoved | Integer | Specifies how many pixels move for each 1 pixel move by the user.  This can make the lists scroll quicker.  The default is 1.
 kineticScrollingEnabled | Boolean | Sets if the kinetic scrolling is enabled to true or false.  The default value is true.  
+widgetSize | Integer | This specifies the size of the widget.
