@@ -14,7 +14,7 @@ To obtain the Screen widget in JavaScript use the function:
         
         `var screen = mm.App.getScreen();`
         
-The attributes for the text widget are the following:
+The attributes for the Screen widget are the following:
 
 Attributes | Type | Description
  --- | --- | ---
