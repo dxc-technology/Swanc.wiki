@@ -12,3 +12,51 @@ fontType | String | This can be "bold", "italic" and "normal".  "normal" is the 
 textBaseLine | String | This is the baseline for the font can be "hanging", "middle", "top", "alphabetic", "ideographic", "bottom".  The default is "top".
 vertical | Boolean | If this is true, the text will be displayed vertically.  If this is fault the text is shown horizontally.  The default is false.
 fontsize | Integer | This is the font size of the text.
+
+### XML Text Widget Example
+```
+<Widget>
+    <Id>HelloWorldText</Id>
+    <Class>Text</Class>
+    <L>1</L>
+    <Style>
+        <Colour>#000000</Colour>
+     </Style>
+     <Font>Arial</Font>
+     <FontSize>14</FontSize>
+     <AlignHoz>CENTER</AlignHoz>
+     <AlignVert>CENTER</AlignVert>
+     <Text>Hello World!</Text>
+</Widget>
+```
+
+In this example the <Text> tag has been used.  The text has been hardcoded.  Instead of hardcoding the text it is possible to set up a messages file for each language.  Here is an example of an English message file called "messages_en.xml":
+```
+<?xml version="1.0" encoding="UTF-8"?>
+<Message>
+    <MessageSection>
+        <Id>Main</Id>
+        <Messages>
+            <M id="MSG_HELLO_WORLD">Hello World!</M>
+        </Messages>
+    </MessageSection>
+</Message>
+```
+
+Now instead of using the <Text> tag in the XML file, use the <Message> tag and it will be retrieved from the correct messages file.  An example is:
+
+```
+<Widget>
+    <Id>HelloWorldText</Id>
+    <Class>Text</Class>
+    <L>1</L>
+    <Style>
+        <Colour>#000000</Colour>
+     </Style>
+     <Font>Arial</Font>
+     <FontSize>14</FontSize>
+     <AlignHoz>CENTER</AlignHoz>
+     <AlignVert>CENTER</AlignVert>
+     <Message>MSG_HELLO_WORLD</Message>
+</Widget>
+```
