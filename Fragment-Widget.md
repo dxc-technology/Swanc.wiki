@@ -1,4 +1,4 @@
-The Fragment widget is a box that can contain other widgets.  It is very versatile and it can be used for many different things including a button, a tab bar etc.
+The Fragment widget is a rectangle area that is drawn.  It is a container widget so that other widgets can be drawn on to it. No Button widget exists in this framework, because the Fragment widget can be used just like a Button also.  It allows for a click action.
 
 The attributes for the Input widget are:
 
