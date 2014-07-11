@@ -21,3 +21,35 @@ kineticScrollingEnabled | Boolean | Set to true to enable kinetic scrolling.  Th
 calculateHeightAuto | Boolean | Set to true to calculate the height of the input text automatically.  The default is false.
 closeEditOnEnter | Boolean | If set to true, the edit will be closed on enter otherwise the edit input will remain.  The default is true.
 editMode | Boolean | When set to true the input is being edited currently by the user.
+
+### XML Input Widget Example
+
+This is an example of the Input Widget written in XML:
+```
+<Widget>
+    <Id>NameInput</Id>
+    <Class>Input</Class>
+    <Y>90</Y>
+    <H>30</H>
+    <W>80%</W>
+    <L>100</L>
+    <Div>main</Div>
+    <AlignHoz>CENTER</AlignHoz>
+    <InputText>
+        <Widget>
+             <Class>Text</Class>
+             <Style>
+                 <Colour>#000000</Colour>
+             </Style>
+             <Font>Arial</Font>
+             <FontSize>14</FontSize>
+             <AlignVert>CENTER</AlignVert>
+        </Widget>
+   </InputText>
+   <Style>
+        <Colour>#FFFFFF</Colour>
+        <BorderColour>#000000</BorderColour>
+        <BorderW>1</BorderW>
+   </Style>
+</Widget>
+```
