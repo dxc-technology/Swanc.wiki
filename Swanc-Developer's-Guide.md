@@ -100,7 +100,7 @@ This version of Swanc contains the following widgets:
 * [WidgetList](https://github.com/csc/Swanc/wiki/WidgetList-Widget)
 * [Fragment](https://github.com/csc/Swanc/wiki/Fragment-Widget)
 * [Circle](https://github.com/csc/Swanc/wiki/Circle-Widget)
-* Polygon
+* [Polygon](https://github.com/csc/Swanc/wiki/Polygon-Widget)
 * Animation
 * Page
 * PageFlow
