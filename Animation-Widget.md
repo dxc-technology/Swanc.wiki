@@ -9,12 +9,8 @@ Attribute | Type | Description
 m | [Widget](https://github.com/csc/Swanc/wiki/Main-Widget-Class) | The main Widget Class.
 s | [WidgetStyle](https://github.com/csc/Swanc/wiki/Widget-Style) | The style of the widget.
 clickAction | Function | This is a function that is called when a user taps on the fragment.  The function signature is `function(Animation Widget, x position of user tap, y position of user tap)`
-animate: animateIn,  // This is a function that is called on each animation loop.  This is for external use.
-                playAnimation: false,  // When true the animation is being played, when false the animation is not played.
-                animationTimeout: 33,  // This sets the amimation interval, in miliseconds (Integer).  Set as default to 33 miliseconds, standard to trick eye for smooth animation.  This is only a reference, if each screen takes longer than 33 miliseconds to draw than the value will actually be higher.
-                s: null,  // Links to WidgetStyle that specifies the style of this animation.  If this is set to null, no background rectangle is drawn.
-                clickAction: null,  // Links to WidgetClick, this is called when the animation is clicked/tapped.
-                redrawAll: false,  // When true the whole screen is drawn on the animation (not just animation area.)
-                animationLoop: null,  // This is called on each animation loop, checks for collisions etc.  (This is generally used only for internal use).
-                timeOutRunning: null,  // Stores the animate time out.  (Internal use only)
-                collisions: null // CollisionDetection class: Stores the possible collisions within this animation.
+animate | Function | This is a function that is called on each animation loop.  The signature of this function is `animate(context for HTML5 canvas tag, x position, y position, Animation widget)`
+playAnimation | Boolean | When true the animation is being played, when false the animation is not being played.
+animationTimeout | Integer | This sets the animation interval the screen is redrawn in milliseconds.  Default is 33 milliseconds, this is the standard to trick the eyes for smooth animation.  This is only a reference, if each screen takes longer than 33 milliseconds to draw than the value will actually be higher.  
+redrawAll | Boolean | When true the whole screen is drawn not just the animation area.  When this is set to true only the animation area is redrawn.  The default is false.
+collisions | CollisionDetection | Stores the possible collisions within this animation.
