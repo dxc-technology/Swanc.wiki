@@ -99,7 +99,7 @@ This version of Swanc contains the following widgets:
 * [Screen](https://github.com/csc/Swanc/wiki/Screen-Widget)
 * [WidgetList](https://github.com/csc/Swanc/wiki/WidgetList-Widget)
 * [Fragment](https://github.com/csc/Swanc/wiki/Fragment-Widget)
-* Circle
+* [Circle](https://github.com/csc/Swanc/wiki/Circle-Widget)
 * Polygon
 * Animation
 * Page
