@@ -103,7 +103,7 @@ This version of Swanc contains the following widgets:
 * [Polygon](https://github.com/csc/Swanc/wiki/Polygon-Widget)
 * [Animation](https://github.com/csc/Swanc/wiki/Animation-Widget)
 * [Page](https://github.com/csc/Swanc/wiki/Page-Widget)
-* PageFlow
+* [PageFlow](https://github.com/csc/Swanc/wiki/PageFlow-Widget)
  
 ## Screen Widget
 
