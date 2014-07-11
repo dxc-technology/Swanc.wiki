@@ -20,3 +20,169 @@ numberOfPixelsMovedToDraw | Integer | Specifies how many pixels need to be move 
 pixelsMoved | Integer | Specifies how many pixels move for each 1 pixel move by the user.  This can make the lists scroll quicker.  The default is 1.
 kineticScrollingEnabled | Boolean | Sets if the kinetic scrolling is enabled to true or false.  The default value is true.  
 widgetSize | Integer | This specifies the size of the widget.
+
+### XML List Widget Example
+
+This is an example of the vertical list written in XML.  The SimpleVerticalListFragment has been created in the common.xml file and is a Fragment widget.  This list will display 16 items.
+
+```
+<Widget>
+	<Id>SimpleVerticalList</Id>
+	<Class>List</Class>
+	<X>0</X>
+	<Y>100</Y>
+	<W>100%</W>
+	<H>70%</H>
+	<L>1</L>
+	<GapSize>0</GapSize>
+	<WidgetsCanBeMoved>False</WidgetsCanBeMoved>
+	<Vertical>True</Vertical>
+	<ShowOutOfArea>True</ShowOutOfArea>
+	<Widgets>
+		<Widget>
+			<Class>SimpleVerticalListFragment</Class>
+			<Widgets>
+				<Widget>
+					<Id>SimpleVerticalListFragmentText</Id>
+					<Text>List Item 1</Text>
+				</Widget>
+			</Widgets>
+		</Widget>
+		<Widget>
+			<Class>SimpleVerticalListFragment</Class>
+			<Widgets>
+				<Widget>
+					<Id>SimpleVerticalListFragmentText</Id>
+					<Text>List Item 2</Text>
+				</Widget>
+			</Widgets>
+		</Widget>
+		<Widget>
+			<Class>SimpleVerticalListFragment</Class>
+			<Widgets>
+				<Widget>
+					<Id>SimpleVerticalListFragmentText</Id>
+					<Text>List Item 3</Text>
+				</Widget>
+			</Widgets>
+		</Widget>
+		<Widget>
+			<Class>SimpleVerticalListFragment</Class>
+			<Widgets>
+				<Widget>
+					<Id>SimpleVerticalListFragmentText</Id>
+					<Text>List Item 4</Text>
+				</Widget>
+			</Widgets>
+		</Widget>
+		<Widget>
+			<Class>SimpleVerticalListFragment</Class>
+			<Widgets>
+				<Widget>
+					<Id>SimpleVerticalListFragmentText</Id>
+					<Text>List Item 5</Text>
+				</Widget>
+			</Widgets>
+		</Widget>
+		<Widget>
+			<Class>SimpleVerticalListFragment</Class>
+			<Widgets>
+				<Widget>
+					<Id>SimpleVerticalListFragmentText</Id>
+					<Text>List Item 6</Text>
+				</Widget>
+			</Widgets>
+		</Widget>
+		<Widget>
+			<Class>SimpleVerticalListFragment</Class>
+			<Widgets>
+				<Widget>
+					<Id>SimpleVerticalListFragmentText</Id>
+					<Text>List Item 7</Text>
+				</Widget>
+			</Widgets>
+		</Widget>
+		<Widget>
+			<Class>SimpleVerticalListFragment</Class>
+			<Widgets>
+				<Widget>
+					<Id>SimpleVerticalListFragmentText</Id>
+					<Text>List Item 8</Text>
+				</Widget>
+			</Widgets>
+		</Widget>
+		<Widget>
+			<Class>SimpleVerticalListFragment</Class>
+			<Widgets>
+				<Widget>
+					<Id>SimpleVerticalListFragmentText</Id>
+					<Text>List Item 9</Text>
+				</Widget>
+			</Widgets>
+		</Widget>
+		<Widget>
+			<Class>SimpleVerticalListFragment</Class>
+			<Widgets>
+				<Widget>
+					<Id>SimpleVerticalListFragmentText</Id>
+					<Text>List Item 10</Text>
+				</Widget>
+			</Widgets>
+		</Widget>
+		<Widget>
+			<Class>SimpleVerticalListFragment</Class>
+			<Widgets>
+				<Widget>
+					<Id>SimpleVerticalListFragmentText</Id>
+					<Text>List Item 11</Text>
+				</Widget>
+			</Widgets>
+		</Widget>
+		<Widget>
+			<Class>SimpleVerticalListFragment</Class>
+			<Widgets>
+				<Widget>
+					<Id>SimpleVerticalListFragmentText</Id>
+					<Text>List Item 12</Text>
+				</Widget>
+			</Widgets>
+		</Widget>
+		<Widget>
+			<Class>SimpleVerticalListFragment</Class>
+			<Widgets>
+				<Widget>
+					<Id>SimpleVerticalListFragmentText</Id>
+					<Text>List Item 13</Text>
+				</Widget>
+			</Widgets>
+		</Widget>
+		<Widget>
+			<Class>SimpleVerticalListFragment</Class>
+			<Widgets>
+				<Widget>
+					<Id>SimpleVerticalListFragmentText</Id>
+					<Text>List Item 14</Text>
+				</Widget>
+			</Widgets>
+		</Widget>
+		<Widget>
+			<Class>SimpleVerticalListFragment</Class>
+			<Widgets>
+				<Widget>
+					<Id>SimpleVerticalListFragmentText</Id>
+					<Text>List Item 15</Text>
+				</Widget>
+			</Widgets>
+		</Widget>
+		<Widget>
+			<Class>SimpleVerticalListFragment</Class>
+			<Widgets>
+				<Widget>
+					<Id>SimpleVerticalListFragmentText</Id>
+					<Text>List Item 16</Text>
+				</Widget>
+			</Widgets>
+		</Widget>
+	</Widgets>
+</Widget>
+```
