@@ -14,6 +14,8 @@ vertical | Boolean | If this is true, the text will be displayed vertically.  If
 fontsize | Integer | This is the font size of the text.
 
 ### XML Text Widget Example
+
+This is an example of the Text Widget written in XML:
 ```
 <Widget>
     <Id>HelloWorldText</Id>
