@@ -11,3 +11,7 @@ clickAction | Function | This is a function that is called when a user taps on t
 selectWidget | Widget | If this widget is not null, it allows the polygon to be selected instead on selecting the whole polygon.  When this is selected, this widget is not returned but the polygon.
 xLow | Integer | Specifies the polygon start x value.  The default is 0.
 yLow | Integer | Specifies the polygon start y value.  The default is 0.
+
+### XML Polygon Widget Example
+
+This is an example of the Polygon Widget written in XML.  This shows a triangle Polygon:
