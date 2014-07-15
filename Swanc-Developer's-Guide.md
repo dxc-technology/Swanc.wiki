@@ -1017,14 +1017,14 @@ var function = mm.App.getFunction("PRESS_ME_BUTTON_ACTION");
 ### mm.App.setDeviceType(deviceTypeIn)
 
 This sets the device type.  The device types currently are an Enum of the following:
-
+```
 mm.DEVICE_WP8    // Microsoft Windows Phone 8.
 mm.DEVICE_FIREFOX // Firefox phone.
 mm.DEVICE_ANDROID // Google Android Phones.
 mm.DEVICE_BLACKBERRY  // Blackberry BB10 OS or PlayBook OS.
 mm.DEVICE_OTHER    // Any other OS, normally a browser.
 mm.DEVICE_IOS  // Apple iOS including iPhone and iPad.
-
+```
 An example of setting the device to IOS is:
 ```
 mm.App.setDeviceType(mm.DEVICE_IOS);
@@ -1033,14 +1033,14 @@ mm.App.setDeviceType(mm.DEVICE_IOS);
 ### mm.App.getDeviceType()
 
 This returns the device type.  The device type values are:
-
+```
 mm.DEVICE_WP8    // Microsoft Windows Phone 8.
 mm.DEVICE_FIREFOX // Firefox phone.
 mm.DEVICE_ANDROID // Google Android Phones.
 mm.DEVICE_BLACKBERRY  // Blackberry BB10 OS or PlayBook OS.
 mm.DEVICE_OTHER    // Any other OS, normally a browser.
 mm.DEVICE_IOS  // Apple iOS including iPhone and iPad.
-
+```
 An example of checking the device is:
 ```
 switch (mm.App.getDeviceType()) {
