@@ -46,7 +46,18 @@ The `<StartPage>` tag contains the `<Id>` of the page that will be the first pag
 
 The `<Widgets>` tag specifies all of the pages that are part of this pageflow.  Each page widget is defined in the `<Widget>` tag.  It is possible to define all of the page tags within the pageflow.xml, however this would lead to a large and difficult to read XML file.  Page reuse across different pageflows would not be possible.  To solve this problem, the `<Include>` tag allows for each page.xml file to be inserted.
 
-The `<TransformationName>` tag specifies which transformation will be used when one page navigates to another page.
+The `<TransformationName>` tag specifies which transformation will be used when one page navigates to another page.  The types of transformation that exist are the following:
+
+* PAGE_FLOW_UP
+* PAGE_FLOW_DOWN
+* PAGE_FLOW_RIGHT
+* PAGE_FLOW_LEFT
+* PAGE_FLOW_JUMP
+* PAGE_SLIDE_UP
+* PAGE_SLIDE_DOWN
+* PAGE_SLIDE_RIGHT
+* PAGE_SLIDE_LEFT
+* PAGE_FADE_IN
 
 In the above example we have a page1.xml and a page2.xml file.  The page1.xml contains a button, that when pressed will open page 2.
 
