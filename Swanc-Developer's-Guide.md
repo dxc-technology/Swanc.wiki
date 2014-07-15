@@ -1241,7 +1241,3 @@ A JavaScript example is:
 ```
 var pageFlow = mm.App.getPageFlowForWidget(myWidget);
 ```
-
-
-
-### THIS DOCUMENT IS NOT FINISHED AND IS BEING UPDATED
