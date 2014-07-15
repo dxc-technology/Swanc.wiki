@@ -46,4 +46,4 @@ A kitchen sink has been developed with some of the Swanc features, please look a
 
 # Enhancements
 
-Swanc is a new and vibrant project, new features and enhancements can always improve it.  A list of todo features and enhancements can be found in this [Laundry List](https://github.com/csc/Swanc/wiki/Laundry-List).
+Swanc is a new and vibrant project, new features and enhancements can always improve it.  A list of improvements and problems can be found in this [Laundry List](https://github.com/csc/Swanc/wiki/Laundry-List).
