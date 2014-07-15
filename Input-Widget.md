@@ -56,4 +56,4 @@ This is an example of the Input Widget written in XML:
 
 The above example on the screen is:
 
-![](https://raw.githubusercontent.com/csc/Swanc/master/training/material/images/input_example.png?token=6444768__eyJzY29wZSI6IlJhd0Jsb2I6Y3NjL1N3YW5jL21hc3Rlci90cmFpbmluZy9tYXRlcmlhbC9pbWFnZXMvaW5wdXRfZXhhbXBsZS5wbmciLCJleHBpcmVzIjoxNDA1NjkyNjczfQ%3D%3D--3bda7ba221b324a54e11132c29b21d204f8f51d0)
+![](https://github.com/csc/Swanc/raw/master/training/material/images/input_example.png)
