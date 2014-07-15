@@ -40,3 +40,6 @@ This is an example of the Polygon Widget written in XML.  This shows a triangle 
 	</Style>
 </Widget>
 ```
+The Polygon is shown as:
+
+![](https://github.com/csc/Swanc/blob/master/training/material/images/polygon_widget_example.png)
