@@ -111,3 +111,19 @@ Page2 will contain another BlueButton that closes the page, and returns the view
     </Widgets>
 </Widget>
 ```
+
+# Stages
+
+There are number of stages that happen during a pages life.  A function can be defined for each stage within that cycle.  The function will be called when the page is at the stage.
+
+The stages are:
+
+Stage | Description
+ --- | ---
+Init | Function called when the widget is first created.  Signature: function(pageIn).
+OpenPage | Function called just before a page is opened, not called on every redraw.  Signature: function(pageIn)
+Redraw | Function called on each redraw of the widget.  Signature: function(pageIn)
+AfterOpen | Function called after the page has been shown.  Signature: function(pageIn)
+Close | Function called once just before the page is being closed:  Signature: function(pageIn)
+AfterClose | Function called after page is fully closed:  Signature: function(pageIn)
+
