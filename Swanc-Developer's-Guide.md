@@ -1224,6 +1224,24 @@ var messageText = mm.App.getMessage("MSG_HELLO_WORLD");
 alert(messageText);
 ```
 
+### mm.App.getPageForWidget(widgetIn)
+
+This function returns the page widget, that this widget belongs to.  If this widget is not on a page, null is returned.
+
+A JavaScript example is:
+```
+var page = mm.App.getPageForWidget(myWidget);
+```
+
+### mm.App.getPageFlowForWidget(widgetIn)
+
+This function returns the pageflow widget, that this widget belongs to.
+
+A JavaScript example is:
+```
+var pageFlow = mm.App.getPageFlowForWidget(myWidget);
+```
+
 
 
 ### THIS DOCUMENT IS NOT FINISHED AND IS BEING UPDATED
