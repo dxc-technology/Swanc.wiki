@@ -15,3 +15,28 @@ yLow | Integer | Specifies the polygon start y value.  The default is 0.
 ### XML Polygon Widget Example
 
 This is an example of the Polygon Widget written in XML.  This shows a triangle Polygon:
+```
+<Widget>
+	<Class>Polygon</Class>
+	<AlignVert>CENTER</AlignVert>
+	<AlignHoz>CENTER</AlignHoz>
+	<Class>Polygon</Class>
+	<Polygon>{200,0;400,400;0,400}</Polygon>
+	<OffsetX>0</OffsetX>
+	<OffsetY>0</OffsetY>
+	<Style>
+		<Colour>#000000</Colour>
+		<Transparency>100</Transparency>
+		<Gradient>
+			<Colours>
+				<Colour pos="0">#DF01D7</Colour>
+				<Colour pos="1">#F7FE2E</Colour>
+			</Colours>
+			<StartX>2</StartX>
+			<StartY>2</StartY>
+			<EndX>100</EndX>
+			<EndY>100</EndY>
+		</Gradient>
+	</Style>
+</Widget>
+```
