@@ -26,5 +26,7 @@ A list of problems are provided, these are not listed by importance.
 
 * Kitchen Sink is not complete.  There are certain menu items that do not do anything, because those pages have not been implemented yet.
 
+* Label is currently not working on the Input widget.
+
 
 
