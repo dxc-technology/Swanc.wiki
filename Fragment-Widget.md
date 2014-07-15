@@ -94,7 +94,7 @@ The message_en.xml file is defined as:
 
 This Fragment will be displayed on the screen as:
 
-![](https://raw.githubusercontent.com/csc/Swanc/master/training/material/images/simplebutton.png?token=6444768__eyJzY29wZSI6IlJhd0Jsb2I6Y3NjL1N3YW5jL21hc3Rlci90cmFpbmluZy9tYXRlcmlhbC9pbWFnZXMvc2ltcGxlYnV0dG9uLnBuZyIsImV4cGlyZXMiOjE0MDU2OTY2NTZ9--e21bb9e4f8ed6b80f6fded2079628fcabe1f5e71)
+![](https://github.com/csc/Swanc/raw/master/training/material/images/simplebutton.png)
 
 This example can be found here [Button Example](https://github.com/csc/Swanc/wiki/Simple-Button-Example)
 
@@ -155,4 +155,4 @@ It is possible to use a Fragment as a popup dialog.  A Fragment can contain any 
 
 The Fragment Popup is shown as:
 
-![](https://raw.githubusercontent.com/csc/Swanc/master/training/material/images/fragment_popup_example.png?token=6444768__eyJzY29wZSI6IlJhd0Jsb2I6Y3NjL1N3YW5jL21hc3Rlci90cmFpbmluZy9tYXRlcmlhbC9pbWFnZXMvZnJhZ21lbnRfcG9wdXBfZXhhbXBsZS5wbmciLCJleHBpcmVzIjoxNDA1Njk3MTA3fQ%3D%3D--b03d0e266ae2f953922f722f584ec5b470ac93f5)
+![](https://github.com/csc/Swanc/raw/master/training/material/images/fragment_popup_example.png)
