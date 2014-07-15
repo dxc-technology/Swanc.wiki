@@ -42,4 +42,4 @@ This is an example of the Polygon Widget written in XML.  This shows a triangle 
 ```
 The Polygon is shown as:
 
-![](https://github.com/csc/Swanc/blob/master/training/material/images/polygon_widget_example.png)
+![](https://github.com/csc/Swanc/raw/master/training/material/images/polygon_widget_example.png)
