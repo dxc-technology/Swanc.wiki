@@ -1004,7 +1004,7 @@ Returns the actual function, that was added in the method mm.App.addFunction.
                     
 Input
 
-    functionWidgetIn:  WigetFunction or String.  This must have either the name or executable set.
+    functionWidgetIn:  WidgetFunction or String.  This must have either the name or executable set.
 
 Output
     Function
