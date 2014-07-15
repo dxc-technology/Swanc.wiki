@@ -1065,4 +1065,27 @@ switch (mm.App.getDeviceType()) {
 }
 ```
 
+### mm.App.getWidgetClass(idIn)
+
+Returns the WidgetClass that is configured in the commons.xml file.
+
+An example widget defined in the common.xml file is:
+```
+<Widget>
+	<Id>SwancPage</Id>
+	<Class>Page</Class>
+	<X>0</X>
+	<Y>0</Y>
+	<H>100%</H>
+	<W>100%</W>
+	<Style>
+		<Colour>#FFFFFF</Colour>  
+	</Style>
+</Widget>
+```
+
+To get the "SwancPage" WidgetClass in JavaScript code use:
+```
+var swancPageWidgetClass = mm.App.getWidgetClass('SwancPage');
+```
 ### THIS DOCUMENT IS NOT FINISHED AND IS BEING UPDATED
