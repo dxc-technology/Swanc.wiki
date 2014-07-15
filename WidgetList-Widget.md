@@ -189,4 +189,4 @@ This is an example of the vertical list written in XML.  The SimpleVerticalListF
 
 The list will be displayed as shown:
 
-![](https://raw.githubusercontent.com/csc/Swanc/master/training/material/images/simple_vertical_list_example.png?token=6444768__eyJzY29wZSI6IlJhd0Jsb2I6Y3NjL1N3YW5jL21hc3Rlci90cmFpbmluZy9tYXRlcmlhbC9pbWFnZXMvc2ltcGxlX3ZlcnRpY2FsX2xpc3RfZXhhbXBsZS5wbmciLCJleHBpcmVzIjoxNDA1Njk1NjY0fQ%3D%3D--f65d426cc750c106cae74fe480d5ad0f9f3cba0c)
+![](https://github.com/csc/Swanc/raw/master/training/material/images/simple_vertical_list_example.png)
