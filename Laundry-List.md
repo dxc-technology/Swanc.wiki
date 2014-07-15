@@ -10,7 +10,7 @@ A list of improvements are provided, these are not listed by preference:
 
 * As we have a messages.xml file to externalise the strings, it might be good to have a similar file to externalise colours.  Instead of writing `<Colour>#FFFFFF</Colour>` it might be a good idea if the developer can define this in an external colours.xml file.  So they would write `<Colour>WHITE</Colour>`.  This idea may be extended further to include theming.
 
-* The name for "Swanc" came from my 3 year old daughter.  She often says "Swanc" and laughs.  When I ask her what "Swanc" is, she informs me that is what Dinosaurs say.  It would be great to get logo for Swanc around Dinosaurs.  This Dinosaur theme could then be used throughout examples, documentation and the Kitchen Sink.
+* The name for "Swanc" came from my 3 year old daughter.  She often says "Swanc" and laughs.  When I ask her what "Swanc" is, she informs me that is what Dinosaurs say.  It would be great to get a logo for Swanc around Dinosaurs.  This Dinosaur theme could then be used throughout examples, documentation and the Kitchen Sink.
 
 * There needs to be a way to validate the XML configuration files, or JSON files in the future.  Some kind of checker could be created, or it might be even better to create a plugin for Eclipse so that code could be checked as the developer was typing it.
 
