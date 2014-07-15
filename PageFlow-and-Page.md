@@ -177,3 +177,14 @@ mm.App.addFunction("AFTER_CLOSE_MY_PAGE", function(pageIn) {
     alert("On After Close My Page");
 });
 ```
+
+# JavaScript Functions
+
+Sometimes it is necessary to manipulate the pages in JavaScript code.  A number of functions exist within Swanc that help with this.
+
+The functions are the following:
+
+Function | Example | Description
+ --- | --- | ---
+getPageInPageFlow(pageFlowIn, pageIdIn) | `var page = mm.Pages.getPageInPageFlow(pageFlow, "Page1");` | Returns a page that is stored in the page flow by its id.
+openPageByPageId: function(pageFlowIn, pageIdIn) | `mm.Pages.openPageByPageId(pageFlow, "Page1");` | Opens a page that belong to the page flow by its page id.
