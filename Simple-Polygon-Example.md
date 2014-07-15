@@ -8,7 +8,7 @@ In this example we will use a **Polygon** widget as a dialog triangle and the "y
 
 The **Polygon** will be displayed as:
 
-![](https://raw.githubusercontent.com/csc/Swanc/master/training/material/images/polygon_example.png?token=6444768__eyJzY29wZSI6IlJhd0Jsb2I6Y3NjL1N3YW5jL21hc3Rlci90cmFpbmluZy9tYXRlcmlhbC9pbWFnZXMvcG9seWdvbl9leGFtcGxlLnBuZyIsImV4cGlyZXMiOjE0MDUzMjI1MzN9--8e95bebdaef45fe86478ca0d024732e3a6afa53d)
+![](https://github.com/csc/Swanc/raw/master/training/material/images/polygon_example.png)
 
 The "Button" **Polygon** will be defined in the common.xml file so that they can be reused through out the whole application.
 
