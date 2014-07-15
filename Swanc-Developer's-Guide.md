@@ -879,14 +879,14 @@ mm.App.start();
 
 This function initialises the canvas with the common.xml and pageflow.xml files.
 
-Input:
-	canvasNameIn:String: is the name of the HTML5 Canvas tag id as specified in the body of HTML page.  (index.html).
-	commonFileIn:String: this is the path + filename of the common.xml file.
-	pageFlowFileIn:String: this is the path + filename of the pageflow.xml file.
-	originalWidthIn:Int: the width in px the application was originally developed for.
-	originalHeightIn:Int: the heigth in px the application was originally developed for.
-Output:
-	callback:Function: This is a function that is called once the Canvas API has been initialised.
+Input
+	canvasNameIn: Is the name of the HTML5 Canvas tag id as specified in the body of HTML page.  (index.html).
+	commonFileIn: This is the path + filename of the common.xml file.
+	pageFlowFileIn: This is the path + filename of the pageflow.xml file.
+	originalWidthIn: The width in pixels the application was originally developed for.
+	originalHeightIn: The height in pixels the application was originally developed for.
+Output
+	callback: This is a function that is called once the Canvas API has been initialised.
 
 This function will scale the application to the size of the canvas tag.  As an example let us imagine an iPhone application was developed using Swanc.  The iPhone 4 has a pixel size of 320px x 480px.  The widgets were arranged according to the iPhone 4 screen size.  Now we want to use the same code on an Android device with a screen size of 720px x 1280px.  So that we do not rewrite the application it is possible to resize the application automatically by initialising it using this function.  The screen automatically scales to the Android device.  An example is:
 
@@ -920,11 +920,11 @@ You should place logic in your JavaScript code to select the correct language ba
                 
 The initMessages function, loads this file into memory.  This should be called before calling any of the initCanvas methods.
                 
-Input:
-    xmlNameIn:String: path + filename of the messages.xml file.
-    messageSection:String: The message section to be loaded, this is set in the tag <Id> in the tag <MessageSection>
-Output:
-    callback: Function: Called once the messages.xml file has been loaded.
+Input
+    xmlNameIn: path + filename of the messages.xml file.
+    messageSection: The message section to be loaded, this is set in the tag <Id> in the tag <MessageSection>
+Output
+    callback: Called once the messages.xml file has been loaded.
 
 An example of the messages.xml file is:
 ```
