@@ -1,4 +1,4 @@
-Page is widget that is a rectangle that refers to a single page.  The Page can be the size of the screen, or just the partial size of the screen.
+Page is a widget that is a rectangle that refers to a single page.  The Page can be the size of the screen, or just the partial size of the screen.
 
 Page is assigned within a PageFlow so it can have page transformations associated to it.
 
