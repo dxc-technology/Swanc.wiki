@@ -1129,7 +1129,101 @@ An example widget defined in the common.xml file is:
 JavaScript code:
 ```
 var swancPageWidgetClass = mm.App.getWidgetClass('SwancPage');
-var swancPage = ("mySwancPage", swancPageWidgetClass);
+var swancPage = mm.App.addWidgetX("mySwancPage", swancPageWidgetClass);
 ```
+
+### mm.App.add(containerWidget, widget) or mm.App.add(widget)
+
+This function can be used to either add a widget to the screen, or add a widget to a container widget.
+                
+To add a widget to the screen widget use as:
+```                
+mm.App.add(widget);
+```                
+To add a widget to a container widget use:
+```                
+mm.App.add(containerWidget, widget);
+```
+
+### mm.App.repaint()
+
+This function forces a repaint of the whole screen.
+                
+This should not need to be called very often, for example on an action etc this is called automatically.
+Should only be used for very specific cases.
+
+An example in JavaScript code is:
+```
+mm.App.repaint();
+```
+
+### mm.App.repaintWidget(widgetIn)
+
+This function forces a repaint of a specific widget not the whole screen.  To repaint the whole screen use:
+```
+mm.App.repaint()
+```             
+This should be used with caution, as it may sometimes give undesirable results.
+                
+This should not need to be called very often, for example on an action etc a repaint is called automatically.
+Should only be used for very specific cases.
+
+An example in JavaScript is:
+```
+mm.App.repaintWidget(myWidget);
+```
+
+### mm.App.deleteWidgetFromParent(widgetIn)
+
+This function deletes a widget from it is parent widget.  If no parent exists, then this does nothing.
+This does not actually remove the widget from memory, it just disconnects it from its parent.
+
+An example in JavaScript is:
+```
+mm.App.deleteWidgetFromParent(myWidget);
+```
+
+### mm.App.deleteAllChildWidgets(containerIn)
+
+This function deletes all the child widgets from the container widget.  It does not actually remove the child
+widgets from memory, it just disconnects them from the parent widget.
+
+An example in JavaScript is:
+```
+mm.App.deleteAllChildWidgets(myFragment);
+```
+
+### mm.App.getWidget(containerIn, idIn)
+
+This function returns a widget within its container widget by the id of the widget as in widget.m.id.
+
+An example in JavaScript is:
+```
+var myWidget = mm.App.getWidget(myFragment, "MyWidget");
+```
+
+### mm.App.getMessage(idIn)
+
+Text messages are stored in the messages.xml file.  This gets the text from the name of the message.  Each message is stored in the tag <M>, the id attribute in this tag refers to the message name.  The <M> tag value is the actual text to be displayed to the user.
+
+An example of the messages.xml file is:
+```
+<?xml version="1.0" encoding="UTF-8"?>
+<Message>
+    <MessageSection>
+        <Id>Main</Id>
+        <Messages>
+            <M id="MSG_HELLO_WORLD">Hello World!</M>
+        </Messages>
+    </MessageSection>
+</Message>
+```
+To get the Hello World message in JavaScript use:
+```
+var messageText = mm.App.getMessage("MSG_HELLO_WORLD");
+alert(messageText);
+```
+
+
 
 ### THIS DOCUMENT IS NOT FINISHED AND IS BEING UPDATED
