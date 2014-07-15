@@ -1088,4 +1088,48 @@ To get the "SwancPage" WidgetClass in JavaScript code use:
 ```
 var swancPageWidgetClass = mm.App.getWidgetClass('SwancPage');
 ```
+
+### mm.App.addWidgetX(idIn, widgetClassIn)
+
+This converts a WidgetClass into an actual widget instance.  A WidgetClass is stored in the common.xml file or pages files.
+                
+For a JavaScript developer it is only possible to get a WidgetClass that is stored in the common.xml file.
+To get the WidgetClass from the common.xml file use this code:
+```               
+mm.App.getWidgetClass
+```
+               
+This class actually creates the actual widget instance.  The WidgetClass could contain a big structure, for example a Fragment with many child widgets.  The whole structure will be instanciated.
+                
+Input
+```
+idIn: String: This will be the id for this new instance, as stored in widget.m.id.  If this is null, the id will be generated.
+widgetClassIn: WidgetClass: This is the actual widget class to be converted.
+```
+Output
+```
+    The new widget instance.
+```                
+An example of using this in conjunction with getWidgetClass.
+common.xml:
+An example widget defined in the common.xml file is:
+```
+<Widget>
+	<Id>SwancPage</Id>
+	<Class>Page</Class>
+	<X>0</X>
+	<Y>0</Y>
+	<H>100%</H>
+	<W>100%</W>
+	<Style>
+		<Colour>#FFFFFF</Colour>  
+	</Style>
+</Widget>
+```
+JavaScript code:
+```
+var swancPageWidgetClass = mm.App.getWidgetClass('SwancPage');
+var swancPage = ("mySwancPage", swancPageWidgetClass);
+```
+
 ### THIS DOCUMENT IS NOT FINISHED AND IS BEING UPDATED
