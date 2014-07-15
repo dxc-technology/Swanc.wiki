@@ -188,3 +188,48 @@ Function | Example | Description
  --- | --- | ---
 getPageInPageFlow(pageFlowIn, pageIdIn) | `var page = mm.Pages.getPageInPageFlow(pageFlow, "Page1");` | Returns a page that is stored in the page flow by its id.
 openPageByPageId: function(pageFlowIn, pageIdIn) | `mm.Pages.openPageByPageId(pageFlow, "Page1");` | Opens a page that belong to the page flow by its page id.
+
+# Swipe 
+
+On a page it is possible to recognise when a user swipes a page.  It is possible to call an action when a user performs a swipe.  The different swipe actions that can be detected are:
+
+* Swipe Left
+* Swipe Right
+* Swipe Down
+* Swipe Up
+
+An example of implementing a swipe action within the page XML is:
+
+```
+```
+<?xml version="1.0" encoding="UTF-8"?>
+<Widget>
+    <Id>MyPage</Id>
+    <Class>StandardPage</Class>
+    <PreLoad>True</PreLoad>
+    <Widgets>
+        ...
+    </Widgets>
+    <Style>
+        <Colour>#00C8FA</Colour>
+    </Style>
+    <SwipeRight>
+        <Navigation>Page1</Navigation>
+    </SwipeRight>
+    <SwipeLeft>
+        <Navigation>Page2</Navigation>
+    </SwipeLeft>
+    <SwipeDown>
+        <Action>SWIPE_DOWN_ACTION</Action>
+    </SwipeDown>
+    <SwipeUp>
+        <ClosePage>True</ClosePage>
+    </SwipeUp>
+</Widget>
+```
+
+As is clearly shown a swipe can implement any of the following actions:
+
+* Navigation : On a swipe this will navigate to the specified page.
+* Action : On a swipe this will call a JavaScript function.  The function signature is `function(pageIn)`
+* ClosePage : On a swipe this will close the current page.
