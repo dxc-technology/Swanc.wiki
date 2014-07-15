@@ -127,3 +127,26 @@ AfterOpen | Function called after the page has been shown.  Signature: function(
 Close | Function called once just before the page is being closed:  Signature: function(pageIn)
 AfterClose | Function called after page is fully closed:  Signature: function(pageIn)
 
+An example page XML file is:
+```
+<?xml version="1.0" encoding="UTF-8"?>
+<Widget>
+    <Id>MyPage</Id>
+    <Class>StandardPage</Class>
+    <PreLoad>True</PreLoad>
+    <Widgets>
+        ...
+    </Widgets>
+    <Style>
+        <Colour>#00C8FA</Colour>
+    </Style>
+    <Stages>
+        <Init>INIT_MY_PAGE</Init>
+        <OpenPage>OPEN_MY_PAGE</OpenPage>
+        <Redraw>REDRAW_MY_PAGE</Redraw>
+        <AfterOpen>AFTER_OPEN_MY_PAGE</AfterOpen>
+        <Close>CLOSE_MY_PAGE</Close>
+        <AfterClose>AFTER_CLOSE_MY_PAGE</AfterClose>
+    </Stages>
+</Widget>
+```
