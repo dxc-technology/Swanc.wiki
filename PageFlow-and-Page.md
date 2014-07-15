@@ -1,1 +1,100 @@
-TODO
+A typical application is build up from a number of pages.  It is normal that one page will call another page etc and that is handled by the page flow.
+
+The **PageFlow** widget is a container widget that contains all of the pages that are necessary for the page flow.  It handles the page transitions from one page to the other etc.
+
+An application typically only has one page flow, but it is possible to have more than one page flow where necessary.  For example on a tablet application it might be decided to split the screen into two separate sections: one section being one page flow, and the other section being another page flow.
+
+It is not necessary for a PageFlow to completely fill the screen.  So the page flow can be considered a section of a screen like a fragment.  The difference being that the pageflow contains pages.   
+
+Page flows are important to Swanc they get they have their own XML file. 
+
+Let us have a look at a pageflow.xml file example for an application with 2 pages.  Page1 and Page2, the pageflow.xml file is:
+
+```
+<?xml version="1.0" encoding="UTF-8"?>
+<PageFlows>
+    <PageFlow>
+        <PreLoad>True</PreLoad>  
+        <Id>MainPageFlow</Id>
+        <Class>PageFlow</Class>
+        <X>0</X>
+        <Y>0</Y>
+        <W>100%</W>
+        <H>100%</H>
+        <StartPage>Page1</StartPage>
+        <Widgets>
+            <Widget>
+                <Include>page1.xml</Include>
+            </Widget>
+            <Widget>
+                <Include>page2.xml</Include>
+            </Widget>
+        </Widgets>
+        <TransformationName>PAGE_FLOW_RIGHT</TransformationName>
+    </PageFlow>
+</PageFlows>
+```
+
+As can be seen the pageflow is defined in the `<PageFlow>` tag, and it is possible to define more than one pageflow in this file.
+
+The `<PreLoad>` tag specifies if the pageflow is loaded when the application is first opened, or if it is only loaded when required.
+The `<Id>` tag specifies the id of this pageflow, and the class tag specifies the “PageFlow” class.   This may be a different pageflow class that was defined in the common.xml file.
+
+The `<X>`, `<Y>`, `<W>` and `<H>` tags specify its position and size relative to its parent the screen widget.
+
+The `<StartPage>` tag contains the `<Id>` of the page that will be the first page of this pageflow.  It will automatically open to this page.  This page must be specified within the <Widgets> tag.
+
+The `<Widgets>` tag specifies all of the pages that are part of this pageflow.  Each page widget is defined in the `<Widget>` tag.  It is possible to define all of the page tags within the pageflow.xml, however this would lead to a large and difficult to read XML file.  Page reuse across different pageflows would not be possible.  To solve this problem, the `<Include>` tag allows for each page.xml file to be inserted.
+
+The `<TransformationName>` tag specifies which transformation will be used when one page navigates to another page.
+
+In the above example we have a page1.xml and a page2.xml file.  The page1.xml contains a button, that when pressed will open page 2.
+
+The page1.xml file example is shown:
+
+```
+<Widget>
+    <Id>Page1</Id>
+    <Class>Page</Class>
+    <PreLoad>True</PreLoad>
+    <X>0</X>
+    <Y>0</Y>
+    <W>100%</W>
+    <H>100%</H>
+    <Widgets>
+        <Widget>
+            <Class>BlueButton</Class>
+            <Click>
+                <Navigation>Page2</Navigation>
+            </Click>
+        </Widget>
+    </Widgets>
+</Widget>
+```
+
+The page1.xml uses the BlueButton that was defined in 1.5.6 Common.xml file section.
+
+In the example above the <Id> tag has been set to Page1 the `<Class>` tag to Page and the position and size of the page has been set.
+The BlueButton widget has been added to the page, with the click action.  This click action then navigates to Page2, when a user presses it.
+
+Page2 will contain another BlueButton that closes the page, and returns the view to the previous page.  The page2.xml XML code is:
+
+```
+<Widget>
+    <Id>Page2</Id>
+    <Class>Page</Class>
+    <PreLoad>True</PreLoad>
+    <X>0</X>
+    <Y>0</Y>
+    <W>100%</W>
+    <H>100%</H>
+    <Widgets>
+        <Widget>
+            <Class>BlueButton</Class>
+            <Click>
+                <ClosePage>True</ClosePage>
+            </Click>
+        </Widget>
+    </Widgets>
+</Widget>
+```
