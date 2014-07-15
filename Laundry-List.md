@@ -16,6 +16,8 @@ A list of improvements are provided, these are not listed by preference:
 
 * Input widget.  The input widget, although it works could do with some improvements.  People have written word processors using the HTML5 Canvas Tag so I am sure this could be improved.
 
+* Add a select widget.  Add a standard HTML5 select tag over the canvas within this widget.  Then when the user selects the standard picker for iOS or spinner for Android is shown to make the selection.
+
 # Problems
 
 A list of problems are provided, these are not listed by importance.
