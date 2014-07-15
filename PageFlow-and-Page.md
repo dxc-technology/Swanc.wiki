@@ -201,7 +201,6 @@ On a page it is possible to recognise when a user swipes a page.  It is possible
 An example of implementing a swipe action within the page XML is:
 
 ```
-```
 <?xml version="1.0" encoding="UTF-8"?>
 <Widget>
     <Id>MyPage</Id>
