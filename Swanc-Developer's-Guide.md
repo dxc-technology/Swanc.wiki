@@ -176,7 +176,7 @@ As is clearly shown, the layers are relevant to the parent widget.  And the frag
 
 The **x** and **y** attributes specify the position of the widget, compared to its parent widget as specified in the parent attribute.  The **x** and **y** refer to the top left of the parent component as 0 and 0.  So **x** refers to the horizontal axis or going from left to right and **y** refers to the vertical axis or going from top to bottom as shown for the **Screen widget* of 1024 by 600.
 
-![](https://raw.githubusercontent.com/csc/Swanc/master/training/material/images/x_and_y.png?token=6444768__eyJzY29wZSI6IlJhd0Jsb2I6Y3NjL1N3YW5jL21hc3Rlci90cmFpbmluZy9tYXRlcmlhbC9pbWFnZXMveF9hbmRfeS5wbmciLCJleHBpcmVzIjoxNDA1MzIxOTQ1fQ%3D%3D--cadeaadfbc30f1ee7a35db596b30da0b4c5455ed)
+![](https://github.com/csc/Swanc/raw/master/training/material/images//x_and_y.png)
 
 When adding a widget to the Screen or composite widget it is possible to specify the **x** and **y** position in pixels or percentages.  Each widget has a specific add function that is used to create the widget.  As part of the add function we pass in the **x** and **y** position.  It is only possible to specify the percentage in the add function.  Once the widget has been created we can only change the **x** and **y** attribute by its pixel position.
 
@@ -210,50 +210,50 @@ Instead of using **x** and **y** attributes to position the widgets, it is possi
 
 ### AlignHoz=LEFT
 
-![](https://raw.githubusercontent.com/csc/Swanc/master/training/material/images/align_hoz_left.png?token=6444768__eyJzY29wZSI6IlJhd0Jsb2I6Y3NjL1N3YW5jL21hc3Rlci90cmFpbmluZy9tYXRlcmlhbC9pbWFnZXMvYWxpZ25faG96X2xlZnQucG5nIiwiZXhwaXJlcyI6MTQwNTMyMTk3Mn0%3D--c71ee70c2f37008644500c1c9515888d140e1a83)
+![](https://github.com/csc/Swanc/raw/master/training/material/images/align_hoz_left.png)
 
 ### AlignHoz=CENTER
 
-![](https://raw.githubusercontent.com/csc/Swanc/master/training/material/images/align_hoz_center.png?token=6444768__eyJzY29wZSI6IlJhd0Jsb2I6Y3NjL1N3YW5jL21hc3Rlci90cmFpbmluZy9tYXRlcmlhbC9pbWFnZXMvYWxpZ25faG96X2NlbnRlci5wbmciLCJleHBpcmVzIjoxNDA1MzIxOTkxfQ%3D%3D--c03d3ab30d03c1a0bcb0411d34fbc223313fdf78)
+![](https://github.com/csc/Swanc/raw/master/training/material/images/align_hoz_center.png)
 
 ### AlignHoz=RIGHT
 
-![](https://raw.githubusercontent.com/csc/Swanc/master/training/material/images/align_hoz_right.png?token=6444768__eyJzY29wZSI6IlJhd0Jsb2I6Y3NjL1N3YW5jL21hc3Rlci90cmFpbmluZy9tYXRlcmlhbC9pbWFnZXMvYWxpZ25faG96X3JpZ2h0LnBuZyIsImV4cGlyZXMiOjE0MDUzMjIwMTN9--b991cc4b338f378673fc3f09b362f5305437182f)
+![](https://github.com/csc/Swanc/raw/master/training/material/images/align_hoz_right.png)
 
 The blue fragment has been aligned to the very edge of the black fragment in the left and right example.  It may be necessary to align the blue fragment to the left or right but with some spacing.  This is possible with the **AlignSpacingHoz** attribute, this attribute is set with pixel value of the spacing.  Two examples are shown here:
 
 ### AlignHoz=LEFT, AlignSpacingHoz=20
 
-![](https://raw.githubusercontent.com/csc/Swanc/master/training/material/images/align_hoz_left_20.png?token=6444768__eyJzY29wZSI6IlJhd0Jsb2I6Y3NjL1N3YW5jL21hc3Rlci90cmFpbmluZy9tYXRlcmlhbC9pbWFnZXMvYWxpZ25faG96X2xlZnRfMjAucG5nIiwiZXhwaXJlcyI6MTQwNTMyMjAzOH0%3D--dad973679b939ba74dbcfd0eb6244949ba024ea3)
+![](https://github.com/csc/Swanc/raw/master/training/material/images/align_hoz_left_20.png)
 
 ### AlignHoz=RIGHT, AlignSpacingHoz=20
 
-![](https://raw.githubusercontent.com/csc/Swanc/master/training/material/images/align_hoz_right_20.png?token=6444768__eyJzY29wZSI6IlJhd0Jsb2I6Y3NjL1N3YW5jL21hc3Rlci90cmFpbmluZy9tYXRlcmlhbC9pbWFnZXMvYWxpZ25faG96X3JpZ2h0XzIwLnBuZyIsImV4cGlyZXMiOjE0MDUzMjIwNjJ9--e0a3b9b266001fd35d1d710bb49d803953939255)
+![](https://github.com/csc/Swanc/raw/master/training/material/images/align_hoz_right_20.png)
 
 **AlignVert**, aligns the widget vertically within its parent it can take three values these are **TOP**, **BOTTOM** and **CENTER**.  The **TOP** value will align the top edge of this widget to the top edge of its parent.  The **BOTTOM** value will align the bottom edge of this widget to the bottom edge of its parent.  The **CENTER** value aligns the widget to the center of its parent.  The examples below show how a blue fragment is positioned within its parent, which is the black fragment:
 
 ### AlignVert=TOP
 
-![](https://raw.githubusercontent.com/csc/Swanc/master/training/material/images/align_vert_top.png?token=6444768__eyJzY29wZSI6IlJhd0Jsb2I6Y3NjL1N3YW5jL21hc3Rlci90cmFpbmluZy9tYXRlcmlhbC9pbWFnZXMvYWxpZ25fdmVydF90b3AucG5nIiwiZXhwaXJlcyI6MTQwNTMyMjA4Nn0%3D--ec0514457fa3eb28204bb8825f7cfae84e60e0dd)
+![](https://github.com/csc/Swanc/raw/master/training/material/images/align_vert_top.png)
 
 ### AlignVert=BOTTOM
 
-![](https://raw.githubusercontent.com/csc/Swanc/master/training/material/images/align_vert_bottom.png?token=6444768__eyJzY29wZSI6IlJhd0Jsb2I6Y3NjL1N3YW5jL21hc3Rlci90cmFpbmluZy9tYXRlcmlhbC9pbWFnZXMvYWxpZ25fdmVydF9ib3R0b20ucG5nIiwiZXhwaXJlcyI6MTQwNTMyMjExMX0%3D--6287a7da734cfee182e3736ee86af35bc001f6ab)
+![](https://github.com/csc/Swanc/raw/master/training/material/images/align_vert_bottom.png)
 
 ### AlignVert=CENTER
 
-![](https://raw.githubusercontent.com/csc/Swanc/master/training/material/images/align_vert_center.png?token=6444768__eyJzY29wZSI6IlJhd0Jsb2I6Y3NjL1N3YW5jL21hc3Rlci90cmFpbmluZy9tYXRlcmlhbC9pbWFnZXMvYWxpZ25fdmVydF9jZW50ZXIucG5nIiwiZXhwaXJlcyI6MTQwNTMyMjEzMX0%3D--78bb2ddcef7575ba40aa83a4d33f0a7cb2b2abef)
+![](https://github.com/csc/Swanc/raw/master/training/material/images/align_vert_center.png)
 
 The blue fragment has been aligned to the very edge of the black fragment in the 
 top and bottom example.  It may be necessary to align the blue fragment to the top or bottom but with some spacing.  This is possible with the **AlignSpacingVert** attribute, this attribute is set with pixel value of the spacing.  Two examples are shown here:
 
 ### AlignVert=TOP, AlignSpacingVert=10
 
-![](https://raw.githubusercontent.com/csc/Swanc/master/training/material/images/align_vert_top_20.png?token=6444768__eyJzY29wZSI6IlJhd0Jsb2I6Y3NjL1N3YW5jL21hc3Rlci90cmFpbmluZy9tYXRlcmlhbC9pbWFnZXMvYWxpZ25fdmVydF90b3BfMjAucG5nIiwiZXhwaXJlcyI6MTQwNTMyMjE1Nn0%3D--42007fbd688f3d8b534ef08846bb7ab8eef7d682)
+![](https://github.com/csc/Swanc/raw/master/training/material/images/align_vert_top_20.png)
 
 ### AlignVert=BOTTOM, AlignSpacingVert=10
 
-![](https://raw.githubusercontent.com/csc/Swanc/master/training/material/images/align_vert_bottom_20.png?token=6444768__eyJzY29wZSI6IlJhd0Jsb2I6Y3NjL1N3YW5jL21hc3Rlci90cmFpbmluZy9tYXRlcmlhbC9pbWFnZXMvYWxpZ25fdmVydF9ib3R0b21fMjAucG5nIiwiZXhwaXJlcyI6MTQwNTMyMjE4MH0%3D--4e15dda3a08149936ff8f3f5c7efb8c591562704)
+![](https://github.com/csc/Swanc/raw/master/training/material/images/align_vert_bottom_20.png)
 
 **Alignment Notes:**
 * If the widget has been set with an **x** value and an **alignHoz** value, the **alignHoz** value will always override the **x** value.  The **x** value will be ignored.
