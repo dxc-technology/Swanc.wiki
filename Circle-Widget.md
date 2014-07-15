@@ -128,4 +128,4 @@ This is an example of the Circle Widget written in XML.  This shows a number of 
 
 The example will be shown as:
 
-![](https://raw.githubusercontent.com/csc/Swanc/master/training/material/images/simple_circle_example.png?token=6444768__eyJzY29wZSI6IlJhd0Jsb2I6Y3NjL1N3YW5jL21hc3Rlci90cmFpbmluZy9tYXRlcmlhbC9pbWFnZXMvc2ltcGxlX2NpcmNsZV9leGFtcGxlLnBuZyIsImV4cGlyZXMiOjE0MDU2OTc1Nzh9--bcea2177b7f7fd3107770e30f48265e35dcf39e5)
+![](https://github.com/csc/Swanc/raw/master/training/material/images/simple_circle_example.png)
