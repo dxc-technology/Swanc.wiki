@@ -963,7 +963,7 @@ mm.App.initMessages("config/messages/messages_en.xml", "Main", function() {
 });
 ```
 
-### getCanvas()
+### mm.App.getCanvas()
 
 This returns the actual HTML5 canvas.  The JavaScript code example of calling this function is:
 ```
