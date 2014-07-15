@@ -857,7 +857,7 @@ mm.App.initCanvasXML("canvasSwanc", "config/app/common.xml", "config/app/pageflo
 
 This function does not perform any scaling of the canvas.
 
-### initCanvasScale(canvasNameIn, originalWidthIn, originalHeightIn) 
+### mm.App.initCanvasScale(canvasNameIn, originalWidthIn, originalHeightIn) 
 
 This function initialises the canvas when no XML files are used.  The "canvasNameIn" is the id of the canvas that is specified on the html page.  
 
@@ -875,7 +875,7 @@ mm.App.initCanvasScale('canvasSwanc', 320, 480);
 mm.App.start();
 ```
 
-### initCanvasXMLScale(canvasNameIn, commonFileIn, pageFlowFileIn, originalWidthIn, originalHeightIn, callback)
+### mm.App.initCanvasXMLScale(canvasNameIn, commonFileIn, pageFlowFileIn, originalWidthIn, originalHeightIn, callback)
 
 This function initialises the canvas with the common.xml and pageflow.xml files.
 
@@ -902,5 +902,54 @@ mm.App.initCanvasXMLScale("canvasSwanc", "config/app/common.xml", "config/app/pa
 });
 ```
 
+### mm.App.start()
+
+This function starts the framework, and should be called after one of the initialise functions has been completed.  An example in JavaScript code is:
+```
+mm.App.initCanvasXML("canvasSwanc", "config/app/common.xml", "config/app/pageflow.xml", function() {
+    // ONCE THE CANVAS HAS BEEN INITIALISED IT CAN BE STARTED
+    mm.App.start();
+});
+```
+
+### mm.App.initMessages: function(xmlNameIn, messageSection, callback)
+
+If the app uses different languages, it is a good idea to put them in the messages.xml file.
+A message.xml file, will be different for each language the application supports. i.e English = messages_en.xml, French = messages_fr.xml.
+You should place logic in your JavaScript code to select the correct language based on the user's preference.
+                
+The initMessages function, loads this file into memory.  This should be called before calling any of the initCanvas methods.
+                
+Input:
+    xmlNameIn:String: path + filename of the messages.xml file.
+    messageSection:String: The message section to be loaded, this is set in the tag <Id> in the tag <MessageSection>
+Output:
+    callback: Function: Called once the messages.xml file has been loaded.
+
+An example of the messages.xml file is:
+```
+<?xml version="1.0" encoding="UTF-8"?>
+<Message>
+    <MessageSection>
+        <Id>Main</Id>
+        <Messages>
+            <M id="MSG_HELLO_WORLD">Hello World!</M>
+        </Messages>
+    </MessageSection>
+</Message>
+```
+An example of calling this function in JavaScript code is:
+```
+mm.App.initMessages("config/messages/messages_en.xml", "Main", function() {
+
+	mm.App.initCanvasXML("canvasSwanc", "config/app/common.xml", "config/app/pageflow.xml", function() {
+
+		// START THE APP
+		mm.App.start();
+		
+	});
+
+});
+```
 
 ### THIS DOCUMENT IS NOT FINISHED AND IS BEING UPDATED
