@@ -896,7 +896,7 @@ HTML Page:
 ```
 A calling example of this JavaScript code is:
 ```
-mm.App.initCanvasXML("canvasSwanc", "config/app/common.xml", "config/app/pageflow.xml", 320, 480, function() {
+mm.App.initCanvasXMLScale("canvasSwanc", "config/app/common.xml", "config/app/pageflow.xml", 320, 480, function() {
     // ONCE THE CANVAS HAS BEEN INITIALISED IT CAN BE STARTED
     mm.App.start();
 });
