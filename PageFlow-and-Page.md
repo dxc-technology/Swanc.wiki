@@ -114,7 +114,7 @@ Page2 will contain another BlueButton that closes the page, and returns the view
 
 # Stages
 
-There are number of stages that happen during a pages life.  A function can be defined for each stage within that cycle.  The function will be called when the page is at the stage.
+There are number of stages that happen during a pages life.  A function can be defined for each stage within that cycle.  The function will be called when the page is at that stage.
 
 The stages are:
 
