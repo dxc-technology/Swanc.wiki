@@ -37,7 +37,7 @@ style.transparency = 100;
 
 A Fragment widget using this Style is displayed as:
 
-![](https://raw.githubusercontent.com/csc/Swanc/master/training/material/images/style_fragment_example.png?token=6444768__eyJzY29wZSI6IlJhd0Jsb2I6Y3NjL1N3YW5jL21hc3Rlci90cmFpbmluZy9tYXRlcmlhbC9pbWFnZXMvc3R5bGVfZnJhZ21lbnRfZXhhbXBsZS5wbmciLCJleHBpcmVzIjoxNDA1NTkxOTE5fQ%3D%3D--c46f4f17ad8b89f5ef163136eae26b9c2f4f06ad)
+![](https://github.com/csc/Swanc/raw/master/training/material/images/style_fragment_example.png)
 
 The Gradient Tag has the following attributes:
 
@@ -101,4 +101,4 @@ style.gradient.colours.push(colour2);
 
 This example used on a Fragment is displayed as:
 
-![](https://raw.githubusercontent.com/csc/Swanc/master/training/material/images/style_gradient.png?token=6444768__eyJzY29wZSI6IlJhd0Jsb2I6Y3NjL1N3YW5jL21hc3Rlci90cmFpbmluZy9tYXRlcmlhbC9pbWFnZXMvc3R5bGVfZ3JhZGllbnQucG5nIiwiZXhwaXJlcyI6MTQwNTU5MzgyNH0%3D--bac9ca0375d515759d91d346c5d23fc914a1181f)
+![](https://github.com/csc/Swanc/raw/master/training/material/images/style_gradient.png)
