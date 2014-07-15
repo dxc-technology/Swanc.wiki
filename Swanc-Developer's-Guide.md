@@ -815,5 +815,19 @@ mm.App.addFunction("INIT_PAGE", function(pageIn) {
 
 The same lines of code can be used to add any type of widget.
 
+# App Module
+
+This is an important module in that it handles, what may be called Controller events such as starting Swanc. It can be considered a Façade to the Swanc API as this is the module that will be used to access many of the Swanc functions from your application JavaScript code.
+
+The list of functions are described here:
+
+### mm.App.initCanvas(canvasNameIn)
+
+The function initialises the canvas when no XML files are used.  The "canvasNameIn" is the name of the canvas that is specified on the html page.  An example is name is "SwancCanvas" defined as:
+```
+<canvas id='canvasSwanc' width='320px' height='480px'></canvas>
+```
+This function does not perform any scaling of the canvas.
+ 
 
 ### THIS DOCUMENT IS NOT FINISHED AND IS BEING UPDATED
