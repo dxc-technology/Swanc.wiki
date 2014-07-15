@@ -176,7 +176,7 @@ As is clearly shown, the layers are relevant to the parent widget.  And the frag
 
 The **x** and **y** attributes specify the position of the widget, compared to its parent widget as specified in the parent attribute.  The **x** and **y** refer to the top left of the parent component as 0 and 0.  So **x** refers to the horizontal axis or going from left to right and **y** refers to the vertical axis or going from top to bottom as shown for the **Screen widget* of 1024 by 600.
 
-![](https://github.com/csc/Swanc/raw/master/training/material/images//x_and_y.png)
+![](https://github.com/csc/Swanc/raw/master/training/material/images/x_and_y.png)
 
 When adding a widget to the Screen or composite widget it is possible to specify the **x** and **y** position in pixels or percentages.  Each widget has a specific add function that is used to create the widget.  As part of the add function we pass in the **x** and **y** position.  It is only possible to specify the percentage in the add function.  Once the widget has been created we can only change the **x** and **y** attribute by its pixel position.
 
