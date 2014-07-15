@@ -59,6 +59,8 @@ The `<TransformationName>` tag specifies which transformation will be used when 
 * PAGE_SLIDE_LEFT
 * PAGE_FADE_IN
 
+The `<TransformationName>` tag can also be used on the Page widget.  The transformation on the Page Widget will override the transformation on the PageFlow widget.
+
 In the above example we have a page1.xml and a page2.xml file.  The page1.xml contains a button, that when pressed will open page 2.
 
 The page1.xml file example is shown:
