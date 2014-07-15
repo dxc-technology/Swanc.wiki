@@ -17,3 +17,5 @@ swipeLeftAction | Function | The function called when a swipe left by the user i
 swipeRightAction | Function | The function called when a swipe right by the user is detected.  Function signature is `function(page)`.
 swipeDownAction | Function | The function called when a swipe down by the user is detected.  Function signature is `function(page)`.
 swipeUpAction | Function | The function called when a swipe up by the user is detected.  Function signature is  `function(page)`.
+
+The Page widget is used in conjunction with the PageFlow widget.  For an example on how to use the PageFlow and Page widget click [HERE.](https://github.com/csc/Swanc/wiki/PageFlow-and-Page)
