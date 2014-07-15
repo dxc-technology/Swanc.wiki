@@ -8,7 +8,7 @@ In this example we will use a **Circle** widget as a dialog circle and the "yes"
 
 The **Circle** will be displayed as:
 
-![](https://raw.githubusercontent.com/csc/Swanc/master/training/material/images/circle_example.png?token=6444768__eyJzY29wZSI6IlJhd0Jsb2I6Y3NjL1N3YW5jL21hc3Rlci90cmFpbmluZy9tYXRlcmlhbC9pbWFnZXMvY2lyY2xlX2V4YW1wbGUucG5nIiwiZXhwaXJlcyI6MTQwNTMyMjQ5N30%3D--6ad9d4a1e38cb6654e54d924159812e995814313)
+![](https://github.com/csc/Swanc/raw/master/training/material/images/circle_example.png)
 
 The "Button" **Circle** will be defined in the common.xml file so that they can be reused through out the whole application.
 
