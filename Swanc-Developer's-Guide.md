@@ -562,6 +562,8 @@ Page2 will contain another BlueButton that closes the page, and returns the view
 </Widget>
 ```
 
+For a more in depth look into the [PageFlow](https://github.com/csc/Swanc/wiki/PageFlow-Widget) and [Page](https://github.com/csc/Swanc/wiki/Page-Widget) click HERE.
+
 # Swanc Modules
 
 Swanc API is contained within the mm.js file.  This file uses the JavaScript Module Pattern.  The Swanc API is split up into a number of modules to organize the code.  These modules are:
