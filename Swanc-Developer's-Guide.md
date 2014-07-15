@@ -963,4 +963,55 @@ mm.App.initMessages("config/messages/messages_en.xml", "Main", function() {
 });
 ```
 
+### getCanvas()
+
+This returns the actual HTML5 canvas.  The JavaScript code example of calling this function is:
+```
+var htmlCanvas = mm.App.getCanvas();
+```
+
+### mm.App.getScreen()
+
+This returns the [Screen widget](https://github.com/csc/Swanc/wiki/Screen-Widget) for this application.  The JavaScript code example of calling this function is:
+```
+var screen = mm.App.getScreen();
+
+// HEIGHT OF THE SCREEN
+var height = screen.m.h;
+```
+
+### mm.App.addFunction(nameIn, functionIn)
+
+Use this to add an external function.  This function can then be used by the XML files.  The name must be unique each time.
+                
+Input
+
+    nameIn: Name of the function i.e "myFunction".
+    functionIn: The actual function i.e myFunction() { .... }
+
+The JavaScript code example of calling this function is:
+```
+// ADD PRESS ME BUTTON ACTION
+mm.App.addFunction("PRESS_ME_BUTTON_ACTION", function(buttonIn, xIn, yIn) {
+	// SIMPLE HELLO WORLD ALERT
+	alert(mm.App.getMessage("MSG_HELLO_WORLD"));
+});
+```
+
+### mm.App.getFunction(functionWidgetIn)
+
+Returns the actual function, that was added in the method mm.App.addFunction.
+                    
+Input
+
+    functionWidgetIn:  WigetFunction or String.  This must have either the name or executable set.
+
+Output
+    Function
+
+The JavaScript code example of calling this function is:
+```
+var function = mm.App.getFunction("PRESS_ME_BUTTON_ACTION");
+```
+
 ### THIS DOCUMENT IS NOT FINISHED AND IS BEING UPDATED
