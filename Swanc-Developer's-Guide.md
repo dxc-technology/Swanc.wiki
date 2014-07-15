@@ -823,11 +823,38 @@ The list of functions are described here:
 
 ### mm.App.initCanvas(canvasNameIn)
 
-The function initialises the canvas when no XML files are used.  The "canvasNameIn" is the name of the canvas that is specified on the html page.  An example is name is "SwancCanvas" defined as:
+This function initialises the canvas when no XML files are used.  The "canvasNameIn" is the id of the canvas that is specified on the html page.  An example id is "canvasSwanc" defined on the HTML page as:
 ```
 <canvas id='canvasSwanc' width='320px' height='480px'></canvas>
 ```
+The calling of this JavaScript code in this example is:
+```
+mm.App.initCanvas('canvasSwanc');
+
+// ONCE THE CANVAS HAS BEEN INITIALISED IT CAN BE STARTED
+mm.App.start();
+```
 This function does not perform any scaling of the canvas.
  
+### mm.App.initCanvasXML(canvasNameIn, commonFileIn, pageFlowFileIn, callback)
+
+This function initialises the canvas with the common.xml and pageflow.xml files.
+
+Input:
+    canvasNameIn: is the name of the HTML5 Canvas tag id as specified in the body of HTML page.  (index.html).
+    commonFileIn: this is the path + filename of the common.xml file.
+    pageFlowFileIn: this is the path + filename of the pageflow.xml file.
+Output:
+    callback: This is a function that is called once the Canvas API has been initialised.  
+
+A calling example of this JavaScript code is:
+```
+mm.App.initCanvasXML("canvasSwanc", "config/app/common.xml", "config/app/pageflow.xml", function() {
+    // ONCE THE CANVAS HAS BEEN INITIALISED IT CAN BE STARTED
+    mm.App.start();
+});
+```
+
+This function does not perform any scaling of the canvas.
 
 ### THIS DOCUMENT IS NOT FINISHED AND IS BEING UPDATED
