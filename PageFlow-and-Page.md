@@ -150,3 +150,30 @@ An example page XML file is:
     </Stages>
 </Widget>
 ```
+
+These stage functions will then be implemented in the JavaScript code as follows:
+```
+mm.App.addFunction("INIT_MY_PAGE", function(pageIn) {
+    alert("On Init My Page");
+});
+
+mm.App.addFunction("OPEN_MY_PAGE", function(pageIn) {
+    alert("On Open My Page");
+});
+
+mm.App.addFunction("REDRAW_MY_PAGE", function(pageIn) {
+    alert("On Redraw My Page");
+});
+
+mm.App.addFunction("AFTER_OPEN_MY_PAGE", function(pageIn) {
+    alert("On After Open My Page");
+});
+
+mm.App.addFunction("CLOSE_MY_PAGE", function(pageIn) {
+    alert("On Close My Page");
+});
+
+mm.App.addFunction("AFTER_CLOSE_MY_PAGE", function(pageIn) {
+    alert("On After Close My Page");
+});
+```
