@@ -9,3 +9,5 @@ s | [WidgetStyle](https://github.com/csc/Swanc/wiki/Widget-Style) | The style of
 currentShownPage | [Page](https://github.com/csc/Swanc/wiki/Page-Widget) | This is the page that is currently being shown to the user.  On top of the stack.
 pageFlow | Array of [Page](https://github.com/csc/Swanc/wiki/Page-Widget) | Array of Page widget.  
 pageFlowController | IPageFlowController | This stores the IPageFlowController, if it is not stored at page level. 
+
+The PageFlow widget is used in conjunction with the [Page widget](https://github.com/csc/Swanc/wiki/Page-Widget).  For an example on how to use the PageFlow and Page widget click [HERE.](https://github.com/csc/Swanc/wiki/PageFlow-and-Page)
