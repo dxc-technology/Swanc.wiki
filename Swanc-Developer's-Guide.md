@@ -857,4 +857,22 @@ mm.App.initCanvasXML("canvasSwanc", "config/app/common.xml", "config/app/pageflo
 
 This function does not perform any scaling of the canvas.
 
+### initCanvasScale(canvasNameIn, originalWidthIn, originalHeightIn) 
+
+This function initialises the canvas when no XML files are used.  The "canvasNameIn" is the id of the canvas that is specified on the html page.  
+
+This function will scale the application to the size of the canvas tag.  As an example let us imagine an iPhone application was developed using Swanc.  The iPhone 4 has a pixel size of 320px x 480px.  The widgets were arranged according to the iPhone 4 screen size.  Now we want to use the same code on an Android device with a screen size of 720px x 1280px.  So that we do not rewrite the application it is possible to resize the application automatically by initialising it using this function.  The screen automatically scales to the Android device.  For this to work it is necessary to pass in the original height and width the application was developed for.  An example is:
+
+HTML Page:
+```
+<canvas id='canvasSwanc' width='720px' height='1280px'></canvas>
+```
+The calling of this JavaScript code in this example is:
+```
+mm.App.initCanvasScale('canvasSwanc', 320, 480);
+
+// ONCE THE CANVAS HAS BEEN INITIALISED IT CAN BE STARTED
+mm.App.start();
+```
+
 ### THIS DOCUMENT IS NOT FINISHED AND IS BEING UPDATED
