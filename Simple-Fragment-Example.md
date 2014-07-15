@@ -8,7 +8,7 @@ In this example we will use a **Fragment** widget as a header box for the page. 
 
 The page will be displayed as:
 
-![](https://raw.githubusercontent.com/csc/Swanc/master/training/material/images/fragment_example.png?token=6444768__eyJzY29wZSI6IlJhd0Jsb2I6Y3NjL1N3YW5jL21hc3Rlci90cmFpbmluZy9tYXRlcmlhbC9pbWFnZXMvZnJhZ21lbnRfZXhhbXBsZS5wbmciLCJleHBpcmVzIjoxNDA1MzIyNDU0fQ%3D%3D--274c2fd948a107e150886da765ea0e1710b91272)
+![](https://github.com/csc/Swanc/raw/master/training/material/images/fragment_example.png)
 
 The "Header" and the "Button" **Fragment** will be defined in the common.xml file so that they can be reused through out the whole application.
 
